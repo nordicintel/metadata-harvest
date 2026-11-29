@@ -3,36 +3,36 @@
   "identifier": "EN0124_1.px",
   "language": "en",
   "updated": "2026-10-01",
-  "retrieved_at": "2026-10-17T07:11:52.638110+00:00",
+  "retrieved_at": "2026-11-29T12:10:29.835054+00:00",
   "responses": {
     "metadata": {
-      "title": "Biogas production per installation category, years 2005-2025 (GWh) by Year, Installation category and Unit",
+      "title": "Biogas production per installation category, years 2005-2025 (GWh) by Year and Installation category",
       "variables": [
         {
           "code": "År",
           "text": "Year",
           "values": [
-            "0",
-            "1",
-            "2",
-            "3",
-            "4",
-            "5",
-            "6",
-            "7",
-            "8",
-            "9",
-            "10",
-            "11",
-            "12",
-            "13",
-            "14",
-            "15",
-            "16",
-            "17",
-            "18",
-            "19",
-            "20"
+            "2005",
+            "2006",
+            "2007",
+            "2008",
+            "2009",
+            "2010",
+            "2011",
+            "2012",
+            "2013",
+            "2014",
+            "2015",
+            "2016",
+            "2017",
+            "2018",
+            "2019",
+            "2020",
+            "2021",
+            "2022",
+            "2023",
+            "2024",
+            "2025"
           ],
           "valueTexts": [
             "2005",
@@ -56,38 +56,29 @@
             "2023",
             "2024",
             "2025"
-          ]
+          ],
+          "time": true
         },
         {
           "code": "Anläggningstyp",
           "text": "Installation category",
           "values": [
-            "0",
             "1",
             "2",
             "3",
             "4",
             "5",
-            "6"
+            "6",
+            "7"
           ],
           "valueTexts": [
-            "Sewage treatment plant",
-            "Co-digestion facilities",
-            "Farm biogas plats",
-            "Industrial gas plants",
-            "Gasification plants",
-            "Landfills",
-            "Total"
-          ]
-        },
-        {
-          "code": "Enhet",
-          "text": "Unit",
-          "values": [
-            "0"
-          ],
-          "valueTexts": [
-            "GWh"
+            "1 Sewage treatment plant",
+            "2 Co-digestion facilities",
+            "3 Farm biogas plats",
+            "4 Industrial gas plants",
+            "5 Gasification plants",
+            "6 Landfills",
+            "7 Total"
           ]
         }
       ]
@@ -126,14 +117,14 @@
           "path": "/Officiell_energistatistik/Produktion_av_biogas_och_rotrester",
           "published": "2026-10-01",
           "score": 1.0,
-          "title": "Biogas production per installation category, years 2005-2025 (GWh) by Year, Installation category and Unit",
+          "title": "Biogas production per installation category, years 2005-2025 (GWh) by Year and Installation category",
           "web_url": "https://pxexternal.energimyndigheten.se/pxweb/en/Energimyndighetens_statistikdatabas/Energimyndighetens_statistikdatabas__Officiell_energistatistik__Produktion_av_biogas_och_rotrester/EN0124_1.px/"
         }
       ],
       "provider_code": "energi",
       "published": "2026-10-01",
       "score": 1.0,
-      "title": "Biogas production per installation category, years 2005-2025 (GWh) by Year, Installation category and Unit",
+      "title": "Biogas production per installation category, years 2005-2025 (GWh) by Year and Installation category",
       "web_url": "https://pxexternal.energimyndigheten.se/pxweb/en/Energimyndighetens_statistikdatabas/Energimyndighetens_statistikdatabas__Officiell_energistatistik__Produktion_av_biogas_och_rotrester/EN0124_1.px/"
     },
     "config": {
@@ -147,22 +138,27 @@
   "derived": {
     "samples": [
       {
-        "label": "Biogas production per installation category, years 2005-2025 (GWh) by Year, Installation category and Unit",
-        "source": "Energimyndigheten",
+        "label": "Biogas production per installation category, years 2005-2025 (GWh) by Year and Installation category",
+        "source": "Swedish Energy Agency",
         "updated": "2026-10-01T07:00:00Z",
         "note": [
           "Teckenförklaring\r\n0 : Större än 0 men mindre än 0,5\r\n-  : Noll\r\n.. : Uppgift inte tillgänglig, för osäker för att anges eller borttagen av sekretesskäl\r\n"
         ],
         "role": {
-          "metric": []
+          "time": [
+            "År"
+          ],
+          "metric": [
+            "Anläggningstyp"
+          ]
         },
         "dimension": {
           "År": {
             "label": "Year",
             "category": {
               "label": {
-                "0": "2005",
-                "1": "2006"
+                "2005": "2005",
+                "2006": "2006"
               }
             },
             "extension": {
@@ -174,117 +170,91 @@
             "label": "Installation category",
             "category": {
               "label": {
-                "0": "Sewage treatment plant",
-                "1": "Co-digestion facilities"
-              }
-            },
-            "extension": {
-              "elimination": false,
-              "show": "value"
-            }
-          },
-          "Enhet": {
-            "label": "Unit",
-            "category": {
-              "label": {
-                "0": "GWh"
-              }
-            },
-            "extension": {
-              "elimination": false,
-              "show": "value"
-            }
-          }
-        },
-        "extension": {
-          "px": {
-            "decimals": 1,
-            "official-statistics": false,
-            "aggregallowed": true,
-            "language": "sv",
-            "contents": "Biogas production per installation category, years 2005-2025 (GWh)",
-            "descriptiondefault": false,
-            "heading": [
-              "Anläggningstyp",
-              "Enhet"
-            ],
-            "stub": [
-              "År"
-            ],
-            "matrix": "EN0124_1",
-            "subject-code": "EN",
-            "subject-area": "Energy"
-          },
-          "contact": [
-            {
-              "raw": "Johan Harrysson, Tel: +46(0)16-5420632, E-post: johan.harrysson@energimyndigheten.se"
-            }
-          ],
-          "metadata_harvest": {
-            "auxiliary_dimensions": {
-              "ContentsCode": {
-                "label": "EliminatedContents",
-                "category": {
-                  "index": {
-                    "EliminatedValue": 0
-                  },
-                  "label": {
-                    "EliminatedValue": "Biogas production per installation category, years 2005-2025 (GWh)"
-                  },
-                  "unit": {
-                    "EliminatedValue": {
-                      "base": "GWh",
-                      "decimals": 1
-                    }
-                  }
+                "1": "1 Sewage treatment plant",
+                "2": "2 Co-digestion facilities"
+              },
+              "unit": {
+                "1": {
+                  "base": "GWh",
+                  "decimals": 1
                 },
-                "extension": {
-                  "elimination": true
+                "2": {
+                  "base": "GWh",
+                  "decimals": 1
                 }
               }
             },
-            "auxiliary_roles": {
-              "metric": [
-                "ContentsCode"
-              ]
+            "extension": {
+              "elimination": false,
+              "show": "value"
             }
           }
+        },
+        "extension": {
+          "px": {
+            "tableid": "EN0124_1",
+            "decimals": 1,
+            "official-statistics": true,
+            "aggregallowed": true,
+            "language": "sv",
+            "contents": "Biogas production per installation category, years 2005-2025 (GWh)",
+            "descriptiondefault": false,
+            "heading": [
+              "Anläggningstyp"
+            ],
+            "stub": [
+              "År"
+            ],
+            "matrix": "EN0124_1",
+            "subject-code": "EN",
+            "subject-area": "Energy"
+          },
+          "contact": [
+            {
+              "raw": "Statistik, +46 (0) 16 5442000"
+            }
+          ]
         }
       },
       {
-        "label": "Biogas production per installation category, years 2005-2025 (GWh) by Year, Installation category and Unit",
-        "source": "Energimyndigheten",
+        "label": "Biogas production per installation category, years 2005-2025 (GWh) by Year and Installation category",
+        "source": "Swedish Energy Agency",
         "updated": "2026-10-01T07:00:00Z",
         "note": [
           "Teckenförklaring\r\n0 : Större än 0 men mindre än 0,5\r\n-  : Noll\r\n.. : Uppgift inte tillgänglig, för osäker för att anges eller borttagen av sekretesskäl\r\n"
         ],
         "role": {
-          "metric": []
+          "time": [
+            "År"
+          ],
+          "metric": [
+            "Anläggningstyp"
+          ]
         },
         "dimension": {
           "År": {
             "label": "Year",
             "category": {
               "label": {
-                "2": "2007",
-                "3": "2008",
-                "4": "2009",
-                "5": "2010",
-                "6": "2011",
-                "7": "2012",
-                "8": "2013",
-                "9": "2014",
-                "10": "2015",
-                "11": "2016",
-                "12": "2017",
-                "13": "2018",
-                "14": "2019",
-                "15": "2020",
-                "16": "2021",
-                "17": "2022",
-                "18": "2023",
-                "19": "2024",
-                "20": "2025"
+                "2007": "2007",
+                "2008": "2008",
+                "2009": "2009",
+                "2010": "2010",
+                "2011": "2011",
+                "2012": "2012",
+                "2013": "2013",
+                "2014": "2014",
+                "2015": "2015",
+                "2016": "2016",
+                "2017": "2017",
+                "2018": "2018",
+                "2019": "2019",
+                "2020": "2020",
+                "2021": "2021",
+                "2022": "2022",
+                "2023": "2023",
+                "2024": "2024",
+                "2025": "2025"
               }
             },
             "extension": {
@@ -296,98 +266,68 @@
             "label": "Installation category",
             "category": {
               "label": {
-                "0": "Sewage treatment plant"
-              }
-            },
-            "extension": {
-              "elimination": false,
-              "show": "value"
-            }
-          },
-          "Enhet": {
-            "label": "Unit",
-            "category": {
-              "label": {
-                "0": "GWh"
-              }
-            },
-            "extension": {
-              "elimination": false,
-              "show": "value"
-            }
-          }
-        },
-        "extension": {
-          "px": {
-            "decimals": 1,
-            "official-statistics": false,
-            "aggregallowed": true,
-            "language": "sv",
-            "contents": "Biogas production per installation category, years 2005-2025 (GWh)",
-            "descriptiondefault": false,
-            "heading": [
-              "Anläggningstyp",
-              "Enhet"
-            ],
-            "stub": [
-              "År"
-            ],
-            "matrix": "EN0124_1",
-            "subject-code": "EN",
-            "subject-area": "Energy"
-          },
-          "contact": [
-            {
-              "raw": "Johan Harrysson, Tel: +46(0)16-5420632, E-post: johan.harrysson@energimyndigheten.se"
-            }
-          ],
-          "metadata_harvest": {
-            "auxiliary_dimensions": {
-              "ContentsCode": {
-                "label": "EliminatedContents",
-                "category": {
-                  "index": {
-                    "EliminatedValue": 0
-                  },
-                  "label": {
-                    "EliminatedValue": "Biogas production per installation category, years 2005-2025 (GWh)"
-                  },
-                  "unit": {
-                    "EliminatedValue": {
-                      "base": "GWh",
-                      "decimals": 1
-                    }
-                  }
-                },
-                "extension": {
-                  "elimination": true
+                "1": "1 Sewage treatment plant"
+              },
+              "unit": {
+                "1": {
+                  "base": "GWh",
+                  "decimals": 1
                 }
               }
             },
-            "auxiliary_roles": {
-              "metric": [
-                "ContentsCode"
-              ]
+            "extension": {
+              "elimination": false,
+              "show": "value"
             }
           }
+        },
+        "extension": {
+          "px": {
+            "tableid": "EN0124_1",
+            "decimals": 1,
+            "official-statistics": true,
+            "aggregallowed": true,
+            "language": "sv",
+            "contents": "Biogas production per installation category, years 2005-2025 (GWh)",
+            "descriptiondefault": false,
+            "heading": [
+              "Anläggningstyp"
+            ],
+            "stub": [
+              "År"
+            ],
+            "matrix": "EN0124_1",
+            "subject-code": "EN",
+            "subject-area": "Energy"
+          },
+          "contact": [
+            {
+              "raw": "Statistik, +46 (0) 16 5442000"
+            }
+          ]
         }
       },
       {
-        "label": "Biogas production per installation category, years 2005-2025 (GWh) by Year, Installation category and Unit",
-        "source": "Energimyndigheten",
+        "label": "Biogas production per installation category, years 2005-2025 (GWh) by Year and Installation category",
+        "source": "Swedish Energy Agency",
         "updated": "2026-10-01T07:00:00Z",
         "note": [
           "Teckenförklaring\r\n0 : Större än 0 men mindre än 0,5\r\n-  : Noll\r\n.. : Uppgift inte tillgänglig, för osäker för att anges eller borttagen av sekretesskäl\r\n"
         ],
         "role": {
-          "metric": []
+          "time": [
+            "År"
+          ],
+          "metric": [
+            "Anläggningstyp"
+          ]
         },
         "dimension": {
           "År": {
             "label": "Year",
             "category": {
               "label": {
-                "0": "2005"
+                "2005": "2005"
               }
             },
             "extension": {
@@ -399,23 +339,33 @@
             "label": "Installation category",
             "category": {
               "label": {
-                "2": "Farm biogas plats",
-                "3": "Industrial gas plants",
-                "4": "Gasification plants",
-                "5": "Landfills",
-                "6": "Total"
-              }
-            },
-            "extension": {
-              "elimination": false,
-              "show": "value"
-            }
-          },
-          "Enhet": {
-            "label": "Unit",
-            "category": {
-              "label": {
-                "0": "GWh"
+                "3": "3 Farm biogas plats",
+                "4": "4 Industrial gas plants",
+                "5": "5 Gasification plants",
+                "6": "6 Landfills",
+                "7": "7 Total"
+              },
+              "unit": {
+                "3": {
+                  "base": "GWh",
+                  "decimals": 1
+                },
+                "4": {
+                  "base": "GWh",
+                  "decimals": 1
+                },
+                "5": {
+                  "base": "GWh",
+                  "decimals": 1
+                },
+                "6": {
+                  "base": "GWh",
+                  "decimals": 1
+                },
+                "7": {
+                  "base": "GWh",
+                  "decimals": 1
+                }
               }
             },
             "extension": {
@@ -426,15 +376,15 @@
         },
         "extension": {
           "px": {
+            "tableid": "EN0124_1",
             "decimals": 1,
-            "official-statistics": false,
+            "official-statistics": true,
             "aggregallowed": true,
             "language": "sv",
             "contents": "Biogas production per installation category, years 2005-2025 (GWh)",
             "descriptiondefault": false,
             "heading": [
-              "Anläggningstyp",
-              "Enhet"
+              "Anläggningstyp"
             ],
             "stub": [
               "År"
@@ -445,68 +395,33 @@
           },
           "contact": [
             {
-              "raw": "Johan Harrysson, Tel: +46(0)16-5420632, E-post: johan.harrysson@energimyndigheten.se"
+              "raw": "Statistik, +46 (0) 16 5442000"
             }
           ],
           "metadata_harvest": {
             "sample_status": [
               {
                 "id": [
-                  "ContentsCode",
                   "År",
-                  "Anläggningstyp",
-                  "Enhet"
+                  "Anläggningstyp"
                 ],
                 "categories": {
-                  "ContentsCode": [
-                    "EliminatedValue"
-                  ],
                   "År": [
-                    "0"
+                    "2005"
                   ],
                   "Anläggningstyp": [
-                    "2",
                     "3",
                     "4",
                     "5",
-                    "6"
-                  ],
-                  "Enhet": [
-                    "0"
+                    "6",
+                    "7"
                   ]
                 },
                 "status": {
                   "2": ".."
                 }
               }
-            ],
-            "auxiliary_dimensions": {
-              "ContentsCode": {
-                "label": "EliminatedContents",
-                "category": {
-                  "index": {
-                    "EliminatedValue": 0
-                  },
-                  "label": {
-                    "EliminatedValue": "Biogas production per installation category, years 2005-2025 (GWh)"
-                  },
-                  "unit": {
-                    "EliminatedValue": {
-                      "base": "GWh",
-                      "decimals": 1
-                    }
-                  }
-                },
-                "extension": {
-                  "elimination": true
-                }
-              }
-            },
-            "auxiliary_roles": {
-              "metric": [
-                "ContentsCode"
-              ]
-            }
+            ]
           }
         }
       }
@@ -519,8 +434,8 @@
             "selection": {
               "filter": "item",
               "values": [
-                "0",
-                "1"
+                "2005",
+                "2006"
               ]
             }
           },
@@ -529,17 +444,8 @@
             "selection": {
               "filter": "item",
               "values": [
-                "0",
-                "1"
-              ]
-            }
-          },
-          {
-            "code": "Enhet",
-            "selection": {
-              "filter": "item",
-              "values": [
-                "0"
+                "1",
+                "2"
               ]
             }
           }
@@ -555,81 +461,63 @@
             "selection": {
               "filter": "item",
               "values": [
-                "2",
+                "2007",
+                "2008",
+                "2009",
+                "2010",
+                "2011",
+                "2012",
+                "2013",
+                "2014",
+                "2015",
+                "2016",
+                "2017",
+                "2018",
+                "2019",
+                "2020",
+                "2021",
+                "2022",
+                "2023",
+                "2024",
+                "2025"
+              ]
+            }
+          },
+          {
+            "code": "Anläggningstyp",
+            "selection": {
+              "filter": "item",
+              "values": [
+                "1"
+              ]
+            }
+          }
+        ],
+        "response": {
+          "format": "json-stat2"
+        }
+      },
+      {
+        "query": [
+          {
+            "code": "År",
+            "selection": {
+              "filter": "item",
+              "values": [
+                "2005"
+              ]
+            }
+          },
+          {
+            "code": "Anläggningstyp",
+            "selection": {
+              "filter": "item",
+              "values": [
                 "3",
                 "4",
                 "5",
                 "6",
-                "7",
-                "8",
-                "9",
-                "10",
-                "11",
-                "12",
-                "13",
-                "14",
-                "15",
-                "16",
-                "17",
-                "18",
-                "19",
-                "20"
-              ]
-            }
-          },
-          {
-            "code": "Anläggningstyp",
-            "selection": {
-              "filter": "item",
-              "values": [
-                "0"
-              ]
-            }
-          },
-          {
-            "code": "Enhet",
-            "selection": {
-              "filter": "item",
-              "values": [
-                "0"
-              ]
-            }
-          }
-        ],
-        "response": {
-          "format": "json-stat2"
-        }
-      },
-      {
-        "query": [
-          {
-            "code": "År",
-            "selection": {
-              "filter": "item",
-              "values": [
-                "0"
-              ]
-            }
-          },
-          {
-            "code": "Anläggningstyp",
-            "selection": {
-              "filter": "item",
-              "values": [
-                "2",
-                "3",
-                "4",
-                "5",
-                "6"
-              ]
-            }
-          },
-          {
-            "code": "Enhet",
-            "selection": {
-              "filter": "item",
-              "values": [
-                "0"
+                "7"
               ]
             }
           }
