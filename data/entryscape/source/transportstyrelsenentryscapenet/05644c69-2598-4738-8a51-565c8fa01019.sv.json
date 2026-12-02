@@ -1,0 +1,464 @@
+{
+  "key": "transportstyrelsenentryscapenet/05644c69-2598-4738-8a51-565c8fa01019/sv",
+  "identifier": "05644c69-2598-4738-8a51-565c8fa01019",
+  "language": "sv",
+  "updated": "2026-05-19T13:56:05.283Z",
+  "retrieved_at": "2026-12-02T00:05:45.166747+00:00",
+  "responses": {
+    "discovery": {
+      "provider_code": "transportstyrelsenentryscapenet",
+      "dataset_code": "05644c69-2598-4738-8a51-565c8fa01019",
+      "language": "sv",
+      "base_url": "https://transportstyrelsen.entryscape.net",
+      "table_url": "https://transportstyrelsen.entryscape.net/rowstore/dataset/05644c69-2598-4738-8a51-565c8fa01019",
+      "title": "Statistik över omkomna i vägtrafiken",
+      "published": "2026-05-19T13:56:05.283Z",
+      "paths": [
+        {
+          "distribution": "https://transportstyrelsen.entryscape.net/store/7/resource/268",
+          "dataset": "https://transportstyrelsen.entryscape.net/store/7/resource/256"
+        }
+      ],
+      "catalogue": {
+        "dataset_title": {
+          "sv": "Statistik över omkomna i vägtrafiken"
+        },
+        "dataset_description": {
+          "sv": "Avser sammanställd statistik över antal omkomna i vägtrafiken. Statistiken tillhandahålls på aggregerad nivå och är uppdelad utefter län, månad, kön, ålder och typ av transportmedel."
+        },
+        "distribution_title": {
+          "sv": "Antal omkomna i trafiken fördelat efter månad, län, samt motorfordonsolycka eller oskyddad trafikant."
+        },
+        "source_distribution": "https://transportstyrelsen.entryscape.net/store/7/resource/264",
+        "distribution_modified": "2026-05-19T13:56:05.283Z",
+        "dataset_modified": null,
+        "dataset_issued": "2025",
+        "publisher": "https://transportstyrelsen.entryscape.net/store/7/resource/1",
+        "themes": [
+          "http://publications.europa.eu/resource/authority/data-theme/TRAN"
+        ]
+      }
+    }
+  },
+  "derived": {
+    "document": {
+      "version": "2.0",
+      "class": "dataset",
+      "label": "Statistik över omkomna i vägtrafiken",
+      "updated": "2026-05-19T13:56:05.283Z",
+      "source": "transportstyrelsenentryscapenet",
+      "id": [
+        "severity",
+        "month",
+        "countyid",
+        "county",
+        "accidenttype",
+        "monthid",
+        "year",
+        "measure"
+      ],
+      "size": [
+        1,
+        12,
+        21,
+        21,
+        3,
+        12,
+        23,
+        1
+      ],
+      "dimension": {
+        "severity": {
+          "label": "severity",
+          "category": {
+            "index": {
+              "Omkomna": 0
+            },
+            "label": {
+              "Omkomna": "Omkomna"
+            }
+          },
+          "extension": {
+            "rowstore": {
+              "column": "severity",
+              "role": "dimension",
+              "reason": "text values",
+              "time": false
+            }
+          }
+        },
+        "month": {
+          "label": "month",
+          "category": {
+            "index": {
+              "april": 0,
+              "augusti": 1,
+              "december": 2,
+              "februari": 3,
+              "januari": 4,
+              "juli": 5,
+              "juni": 6,
+              "maj": 7,
+              "mars": 8,
+              "november": 9,
+              "oktober": 10,
+              "september": 11
+            },
+            "label": {
+              "april": "april",
+              "augusti": "augusti",
+              "december": "december",
+              "februari": "februari",
+              "januari": "januari",
+              "juli": "juli",
+              "juni": "juni",
+              "maj": "maj",
+              "mars": "mars",
+              "november": "november",
+              "oktober": "oktober",
+              "september": "september"
+            }
+          },
+          "extension": {
+            "rowstore": {
+              "column": "month",
+              "role": "dimension",
+              "reason": "name",
+              "time": true
+            }
+          }
+        },
+        "countyid": {
+          "label": "countyid",
+          "category": {
+            "index": {
+              "1": 0,
+              "3": 1,
+              "4": 2,
+              "5": 3,
+              "6": 4,
+              "7": 5,
+              "8": 6,
+              "9": 7,
+              "10": 8,
+              "12": 9,
+              "13": 10,
+              "14": 11,
+              "17": 12,
+              "18": 13,
+              "19": 14,
+              "20": 15,
+              "21": 16,
+              "22": 17,
+              "23": 18,
+              "24": 19,
+              "25": 20
+            },
+            "label": {
+              "1": "1",
+              "3": "3",
+              "4": "4",
+              "5": "5",
+              "6": "6",
+              "7": "7",
+              "8": "8",
+              "9": "9",
+              "10": "10",
+              "12": "12",
+              "13": "13",
+              "14": "14",
+              "17": "17",
+              "18": "18",
+              "19": "19",
+              "20": "20",
+              "21": "21",
+              "22": "22",
+              "23": "23",
+              "24": "24",
+              "25": "25"
+            }
+          },
+          "extension": {
+            "rowstore": {
+              "column": "countyid",
+              "role": "dimension",
+              "reason": "name",
+              "time": false
+            }
+          }
+        },
+        "county": {
+          "label": "county",
+          "category": {
+            "index": {
+              "Blekinge län": 0,
+              "Dalarnas län": 1,
+              "Gotlands län": 2,
+              "Gävleborgs län": 3,
+              "Hallands län": 4,
+              "Jämtlands län": 5,
+              "Jönköpings län": 6,
+              "Kalmar län": 7,
+              "Kronobergs län": 8,
+              "Norrbottens län": 9,
+              "Skåne län": 10,
+              "Stockholms län": 11,
+              "Södermanlands län": 12,
+              "Uppsala län": 13,
+              "Värmlands län": 14,
+              "Västerbottens län": 15,
+              "Västernorrlands län": 16,
+              "Västmanlands län": 17,
+              "Västra Götalands län": 18,
+              "Örebro län": 19,
+              "Östergötlands län": 20
+            },
+            "label": {
+              "Blekinge län": "Blekinge län",
+              "Dalarnas län": "Dalarnas län",
+              "Gotlands län": "Gotlands län",
+              "Gävleborgs län": "Gävleborgs län",
+              "Hallands län": "Hallands län",
+              "Jämtlands län": "Jämtlands län",
+              "Jönköpings län": "Jönköpings län",
+              "Kalmar län": "Kalmar län",
+              "Kronobergs län": "Kronobergs län",
+              "Norrbottens län": "Norrbottens län",
+              "Skåne län": "Skåne län",
+              "Stockholms län": "Stockholms län",
+              "Södermanlands län": "Södermanlands län",
+              "Uppsala län": "Uppsala län",
+              "Värmlands län": "Värmlands län",
+              "Västerbottens län": "Västerbottens län",
+              "Västernorrlands län": "Västernorrlands län",
+              "Västmanlands län": "Västmanlands län",
+              "Västra Götalands län": "Västra Götalands län",
+              "Örebro län": "Örebro län",
+              "Östergötlands län": "Östergötlands län"
+            }
+          },
+          "extension": {
+            "rowstore": {
+              "column": "county",
+              "role": "dimension",
+              "reason": "name",
+              "time": false
+            }
+          }
+        },
+        "accidenttype": {
+          "label": "accidenttype",
+          "category": {
+            "index": {
+              "Motorfordonsolycka. ej kollision med oskyddad": 0,
+              "Olycka med oskyddad trafikant inblandad": 1,
+              "Övrigt": 2
+            },
+            "label": {
+              "Motorfordonsolycka. ej kollision med oskyddad": "Motorfordonsolycka. ej kollision med oskyddad",
+              "Olycka med oskyddad trafikant inblandad": "Olycka med oskyddad trafikant inblandad",
+              "Övrigt": "Övrigt"
+            }
+          },
+          "extension": {
+            "rowstore": {
+              "column": "accidenttype",
+              "role": "dimension",
+              "reason": "text values",
+              "time": false
+            }
+          }
+        },
+        "monthid": {
+          "label": "monthid",
+          "category": {
+            "index": {
+              "1": 0,
+              "2": 1,
+              "3": 2,
+              "4": 3,
+              "5": 4,
+              "6": 5,
+              "7": 6,
+              "8": 7,
+              "9": 8,
+              "10": 9,
+              "11": 10,
+              "12": 11
+            },
+            "label": {
+              "1": "1",
+              "2": "2",
+              "3": "3",
+              "4": "4",
+              "5": "5",
+              "6": "6",
+              "7": "7",
+              "8": "8",
+              "9": "9",
+              "10": "10",
+              "11": "11",
+              "12": "12"
+            }
+          },
+          "extension": {
+            "rowstore": {
+              "column": "monthid",
+              "role": "dimension",
+              "reason": "name",
+              "time": true
+            }
+          }
+        },
+        "year": {
+          "label": "year",
+          "category": {
+            "index": {
+              "2003": 0,
+              "2004": 1,
+              "2005": 2,
+              "2006": 3,
+              "2007": 4,
+              "2008": 5,
+              "2009": 6,
+              "2010": 7,
+              "2011": 8,
+              "2012": 9,
+              "2013": 10,
+              "2014": 11,
+              "2015": 12,
+              "2016": 13,
+              "2017": 14,
+              "2018": 15,
+              "2019": 16,
+              "2020": 17,
+              "2021": 18,
+              "2022": 19,
+              "2023": 20,
+              "2024": 21,
+              "2025": 22
+            },
+            "label": {
+              "2003": "2003",
+              "2004": "2004",
+              "2005": "2005",
+              "2006": "2006",
+              "2007": "2007",
+              "2008": "2008",
+              "2009": "2009",
+              "2010": "2010",
+              "2011": "2011",
+              "2012": "2012",
+              "2013": "2013",
+              "2014": "2014",
+              "2015": "2015",
+              "2016": "2016",
+              "2017": "2017",
+              "2018": "2018",
+              "2019": "2019",
+              "2020": "2020",
+              "2021": "2021",
+              "2022": "2022",
+              "2023": "2023",
+              "2024": "2024",
+              "2025": "2025"
+            }
+          },
+          "extension": {
+            "rowstore": {
+              "column": "﻿year",
+              "role": "dimension",
+              "reason": "name",
+              "time": true
+            }
+          }
+        },
+        "measure": {
+          "label": "measure",
+          "category": {
+            "index": {
+              "quantity": 0
+            },
+            "label": {
+              "quantity": "quantity"
+            }
+          },
+          "extension": {
+            "rowstore": {
+              "columns": {
+                "quantity": "quantity"
+              },
+              "reasons": {
+                "quantity": "numeric values"
+              }
+            }
+          }
+        }
+      },
+      "value": [],
+      "extension": {
+        "metadata_harvest": {
+          "provider_code": "transportstyrelsenentryscapenet",
+          "dataset_code": "05644c69-2598-4738-8a51-565c8fa01019",
+          "language": "sv",
+          "base_url": "https://transportstyrelsen.entryscape.net",
+          "table_url": "https://transportstyrelsen.entryscape.net/rowstore/dataset/05644c69-2598-4738-8a51-565c8fa01019",
+          "title": "Statistik över omkomna i vägtrafiken",
+          "published": "2026-05-19T13:56:05.283Z",
+          "paths": [
+            {
+              "distribution": "https://transportstyrelsen.entryscape.net/store/7/resource/268",
+              "dataset": "https://transportstyrelsen.entryscape.net/store/7/resource/256"
+            }
+          ],
+          "catalogue": {
+            "dataset_title": {
+              "sv": "Statistik över omkomna i vägtrafiken"
+            },
+            "dataset_description": {
+              "sv": "Avser sammanställd statistik över antal omkomna i vägtrafiken. Statistiken tillhandahålls på aggregerad nivå och är uppdelad utefter län, månad, kön, ålder och typ av transportmedel."
+            },
+            "distribution_title": {
+              "sv": "Antal omkomna i trafiken fördelat efter månad, län, samt motorfordonsolycka eller oskyddad trafikant."
+            },
+            "source_distribution": "https://transportstyrelsen.entryscape.net/store/7/resource/264",
+            "distribution_modified": "2026-05-19T13:56:05.283Z",
+            "dataset_modified": null,
+            "dataset_issued": "2025",
+            "publisher": "https://transportstyrelsen.entryscape.net/store/7/resource/1",
+            "themes": [
+              "http://publications.europa.eu/resource/authority/data-theme/TRAN"
+            ]
+          }
+        },
+        "rowstore": {
+          "rowcount": 17388,
+          "columns": [
+            "severity",
+            "quantity",
+            "month",
+            "countyid",
+            "county",
+            "accidenttype",
+            "monthid",
+            "﻿year"
+          ],
+          "strategy": "source_files",
+          "requests": 3,
+          "full_scan_requests": 35,
+          "dimension_key_unique_in_sample": true
+        }
+      },
+      "role": {
+        "metric": [
+          "measure"
+        ],
+        "time": [
+          "month",
+          "monthid",
+          "year"
+        ]
+      }
+    }
+  }
+}

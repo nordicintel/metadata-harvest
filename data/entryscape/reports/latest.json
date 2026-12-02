@@ -1,49 +1,49 @@
 {
-  "run_id": "2e39199c359b4df4a09eb8426c6c07a1",
+  "run_id": "a9f87a18f7e54417963da691c8a90683",
   "status": "completed_with_errors",
   "continue": false,
-  "interrupted": "https://skatteverket.entryscape.net: request budget of 1500 used up",
+  "interrupted": null,
   "selection": null,
   "counts": {
-    "unchanged": 34,
-    "harvested": 472,
-    "empty": 0,
+    "unchanged": 361,
+    "harvested": 194,
+    "empty": 3,
     "deferred": 4,
-    "removed": 3,
-    "failed": 0
+    "removed": 1,
+    "failed": 1
   },
-  "requests": 1500,
+  "requests": 846,
   "deferred_tables": [
+    {
+      "table": "catalogborasse/ee2e049d-6e22-409f-bf86-ab4d8e32e03e",
+      "rowcount": 210155,
+      "reason": "source metadata not public (HTTP 401)",
+      "paging_requests": 420
+    },
+    {
+      "table": "cataloggoteborgse/12e75096-583d-4c0b-afac-093e90d8489e",
+      "rowcount": 51863,
+      "reason": "source files have 51864 rows, the table 51863",
+      "paging_requests": 103
+    },
+    {
+      "table": "cataloggoteborgse/a3185bc2-f9a9-4410-8a63-1f7d5b4655e2",
+      "rowcount": 1088114,
+      "reason": "source files have 2176248 rows, the table 1088114",
+      "paging_requests": 2176
+    },
     {
       "table": "catalogtrollhattanse/1a1947ea-7154-4489-bd7d-cd0fdd1627a1",
       "rowcount": 36052,
-      "reason": "source files have 79696 rows, the table 36052",
+      "reason": "source files have 90693 rows, the table 36052",
       "paging_requests": 72
-    },
-    {
-      "table": "catalogtrollhattanse/82278536-2278-4085-baf7-cae79c63f5a7",
-      "rowcount": 6781,
-      "reason": "source files have 112494 rows, the table 6781",
-      "paging_requests": 13
-    },
-    {
-      "table": "eientryscapenet/87a0fb59-15c2-45a3-94a0-da2bb783831c",
-      "rowcount": 6732,
-      "reason": "source files have 15606 rows, the table 6732",
-      "paging_requests": 13
-    },
-    {
-      "table": "skatteverketentryscapenet/8138117e-f854-4af6-a546-794a96ed0a5d",
-      "rowcount": 5774,
-      "reason": "source files have 9303 rows, the table 5774",
-      "paging_requests": 11
     }
   ],
   "errors": [
     {
-      "stage": "run",
-      "resource": "budget",
-      "error": "Blocked: https://skatteverket.entryscape.net: request budget of 1500 used up"
+      "stage": "metadata",
+      "resource": "transportstyrelsenentryscapenet/66784d16-fa9a-4393-a72e-0f08af6705d7",
+      "error": "AttributeError: 'NoneType' object has no attribute 'replace'"
     }
   ]
 }
