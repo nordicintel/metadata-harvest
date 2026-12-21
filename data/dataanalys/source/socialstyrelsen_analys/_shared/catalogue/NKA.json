@@ -1,0 +1,312 @@
+{
+  "columns": [
+    "MBusinessKey",
+    "HrefIndicatorDashboard",
+    "DataGenerationDate",
+    "MTypeName",
+    "MName",
+    "Unit",
+    "AreaName",
+    "LinkIndicatorDescription",
+    "LinkIndicatorDescriptionTitle",
+    "DataSource",
+    "Description",
+    "DesiredValue",
+    "InputType",
+    "Keywords",
+    "MeasurePeriodInterval"
+  ],
+  "body": {
+    "result": [
+      {
+        "cache_key": "ca48fb64cde066dcf546517c72d41365",
+        "cached_dttm": null,
+        "cache_timeout": 86400,
+        "applied_template_filters": [],
+        "annotation_data": {},
+        "error": null,
+        "is_cached": null,
+        "query": "SELECT TOP 1000 [MBusinessKey] AS [MBusinessKey], [HrefIndicatorDashboard] AS [HrefIndicatorDashboard], [DataGenerationDate] AS [DataGenerationDate], [MTypeName] AS [MTypeName], [MName] AS [MName], [Unit] AS [Unit], [AreaName] AS [AreaName], [LinkIndicatorDescription] AS [LinkIndicatorDescription], [LinkIndicatorDescriptionTitle] AS [LinkIndicatorDescriptionTitle], [DataSource] AS [DataSource], [Description] AS [Description], [DesiredValue] AS [DesiredValue], [InputType] AS [InputType], [Keywords] AS [Keywords], [MeasurePeriodInterval] AS [MeasurePeriodInterval] \nFROM (SELECT\n      [MBusinessKey]\n      ,[MName]\n      ,[MTypeName]\n      ,[InputType]\n      ,[AreaName]\n      ,[URLslugDashboard]\n      ,[URLslugDashboardTitle]\n      ,[LinkIndicatorDescription]\n      ,[LinkIndicatorDescriptionTitle]\n      ,[LinkStartPageDashboardTitle]\n      ,[URLslugStartpageDashboard]\n      ,[LinkAreaDescription]\n      ,[LinkAreaDescriptionTitle]\n      ,[Unit]\n      ,[mattenhet_kort]\n      ,[Description]\n      ,[Aim]\n      ,[DesiredValue]\n      ,[DataSource]\n      ,[Keywords]\n      ,[NumeratorDefinition]\n      ,[DenominatorDefinition]\n      ,[MeasurementPeriodType]\n      ,[FirstYear]\n      ,[LastYear]\n      ,[PeriodType]\n      ,[MeasurePeriodInterval]\n      ,[LastValue]\n      ,[FirstValue]\n      ,[UnitChangeFirstValue]\n      ,[UnitChangePreviousValue]\n      ,[GrowthFirstValue]\n      ,[GrowthPreviousValue]\n      ,[DataGenerationDate]\n\t  ,[semantic].[HrefIndicatorDashboard](\n                                          'dataanalys.socialstyrelsen.se',\n                                          URLslugDashboardTitle, \n                                          Unit, \n                                          UrlslugDashboard\n    ) as HrefIndicatorDashboard \n    ,[semantic].[LinkAreaDashboard]('dataanalys.socialstyrelsen.se', URLslugStartpageDashboard) as LinkStartPageDashboard\n  FROM [semantic].[VAI_NKA_GroupStats_LastObs]\n) AS virtual_table GROUP BY [MBusinessKey], [HrefIndicatorDashboard], [DataGenerationDate], [MTypeName], [MName], [Unit], [AreaName], [LinkIndicatorDescription], [LinkIndicatorDescriptionTitle], [DataSource], [Description], [DesiredValue], [InputType], [Keywords], [MeasurePeriodInterval];\n\n",
+        "status": "success",
+        "stacktrace": null,
+        "rowcount": 10,
+        "sql_rowcount": 10,
+        "from_dttm": null,
+        "to_dttm": null,
+        "label_map": {
+          "MBusinessKey": [
+            "MBusinessKey"
+          ],
+          "HrefIndicatorDashboard": [
+            "HrefIndicatorDashboard"
+          ],
+          "DataGenerationDate": [
+            "DataGenerationDate"
+          ],
+          "MTypeName": [
+            "MTypeName"
+          ],
+          "MName": [
+            "MName"
+          ],
+          "Unit": [
+            "Unit"
+          ],
+          "AreaName": [
+            "AreaName"
+          ],
+          "LinkIndicatorDescription": [
+            "LinkIndicatorDescription"
+          ],
+          "LinkIndicatorDescriptionTitle": [
+            "LinkIndicatorDescriptionTitle"
+          ],
+          "DataSource": [
+            "DataSource"
+          ],
+          "Description": [
+            "Description"
+          ],
+          "DesiredValue": [
+            "DesiredValue"
+          ],
+          "InputType": [
+            "InputType"
+          ],
+          "Keywords": [
+            "Keywords"
+          ],
+          "MeasurePeriodInterval": [
+            "MeasurePeriodInterval"
+          ]
+        },
+        "colnames": [
+          "MBusinessKey",
+          "HrefIndicatorDashboard",
+          "DataGenerationDate",
+          "MTypeName",
+          "MName",
+          "Unit",
+          "AreaName",
+          "LinkIndicatorDescription",
+          "LinkIndicatorDescriptionTitle",
+          "DataSource",
+          "Description",
+          "DesiredValue",
+          "InputType",
+          "Keywords",
+          "MeasurePeriodInterval"
+        ],
+        "indexnames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "coltypes": [
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "data": [
+          {
+            "MBusinessKey": "BUH16",
+            "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/BUH16_kompetens_ht/\">Andel personer 65 år och äldre med hemtjänst som svarat att alla eller flertalet av hemtjänstpersonalen har tillräcklig kunskap och kompetens. Procent</a></span></div></div>",
+            "DataGenerationDate": 1796342400000.0,
+            "MTypeName": "Andel personer 65 år och äldre med hemtjänst som svarat att alla eller flertalet av hemtjänstpersonalen har tillräcklig kunskap och kompetens",
+            "MName": "Andel personer 65 år och äldre med hemtjänst som svarat att alla eller flertalet av hemtjänstpersonalen har tillräcklig kunskap och kompetens",
+            "Unit": "Procent",
+            "AreaName": "Äldreomsorgens utveckling",
+            "LinkIndicatorDescription": "https://www.socialstyrelsen.se/statistik-och-data/indikatorer/indikatorbibliotek/andel-personer-65-ar-och-aldre-med-hemtjanst-som-svarat-att-alla-eller-flertalet-av-hemtjanstpersonalen-har-tillracklig-kunskap-och-kompetens",
+            "LinkIndicatorDescriptionTitle": "Indikatorbeskrivning",
+            "DataSource": "\"Vad tycker de äldre om äldreomsorgen?\", Socialstyrelsen",
+            "Description": "Andel personer 65 år och äldre med hemtjänst som svarat att alla eller flertalet av hemtjänstpersonalen har tillräcklig kunskap och kompetens.",
+            "DesiredValue": "Högt",
+            "InputType": "",
+            "Keywords": "",
+            "MeasurePeriodInterval": "2024-2026"
+          },
+          {
+            "MBusinessKey": "BUS16",
+            "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/BUH16_kompetens_sabo/\">Andel personer 65 år och äldre i särskilt boende för äldre som svarat att alla eller flertalet av personalen på boendet har tillräcklig kunskap och kompetens. Procent</a></span></div></div>",
+            "DataGenerationDate": 1796342400000.0,
+            "MTypeName": "Andel personer 65 år och äldre i särskilt boende för äldre som svarat att alla eller flertalet av personalen på boendet har tillräcklig kunskap och kompetens",
+            "MName": "Andel personer 65 år och äldre i särskilt boende för äldre som svarat att alla eller flertalet av personalen på boendet har tillräcklig kunskap och kompetens",
+            "Unit": "Procent",
+            "AreaName": "Äldreomsorgens utveckling",
+            "LinkIndicatorDescription": "https://www.socialstyrelsen.se/statistik-och-data/indikatorer/indikatorbibliotek/andel-personer-65-ar-och-aldre-i-sarskilt-boende-for-aldre-som-svarat-att-alla-eller-flertalet-av-personalen-pa-boendet-har-tillracklig-kunskap-och-kompetens",
+            "LinkIndicatorDescriptionTitle": "Indikatorbeskrivning",
+            "DataSource": "\"Vad tycker de äldre om äldreomsorgen?\", Socialstyrelsen",
+            "Description": "Andel personer 65 år och äldre i särskilt boende för äldre som svarat att alla eller flertalet av personalen på boendet har tillräcklig kunskap och kompetens.",
+            "DesiredValue": "Högt",
+            "InputType": "",
+            "Keywords": "",
+            "MeasurePeriodInterval": "2024-2026"
+          },
+          {
+            "MBusinessKey": "EUÄ32",
+            "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/EUA32_us_sabo/\">Andel omsorgspersonal som är undersköterska i särskilt boende, vardagar. Procent</a></span></div></div>",
+            "DataGenerationDate": 1796342400000.0,
+            "MTypeName": "Andel omsorgspersonal som är undersköterska i särskilt boende, vardagar",
+            "MName": "Andel omsorgspersonal som är undersköterska i särskilt boende, vardagar",
+            "Unit": "Procent",
+            "AreaName": "Äldreomsorgens utveckling",
+            "LinkIndicatorDescription": "https://www.socialstyrelsen.se/statistik-och-data/indikatorer/indikatorbibliotek/andel-omsorgspersonal-som-ar-underskoterska-i-sarskilt-boende-vardagar",
+            "LinkIndicatorDescriptionTitle": "Indikatorbeskrivning",
+            "DataSource": "Enhetsundersökningen om äldreomsorg och kommunal hälso- och sjukvård, Socialstyrelsen",
+            "Description": "Andel omsorgspersonal som är undersköterska i särskilt boende, vardagar",
+            "DesiredValue": "Högt",
+            "InputType": "",
+            "Keywords": "Fokusområde 5",
+            "MeasurePeriodInterval": "2024-2026"
+          },
+          {
+            "MBusinessKey": "EUÄ32_1",
+            "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/EUA32_1_us_ht/\">Andel omsorgspersonal som är undersköterska i hemtjänst, vardagar. Procent</a></span></div></div>",
+            "DataGenerationDate": 1796342400000.0,
+            "MTypeName": "Andel omsorgspersonal som är undersköterska i hemtjänst, vardagar",
+            "MName": "Andel omsorgspersonal som är undersköterska i hemtjänst, vardagar",
+            "Unit": "Procent",
+            "AreaName": "Äldreomsorgens utveckling",
+            "LinkIndicatorDescription": "https://www.socialstyrelsen.se/statistik-och-data/indikatorer/indikatorbibliotek/andel-omsorgspersonal-som-ar-underskoterska-i-hemtjanst-vardagar",
+            "LinkIndicatorDescriptionTitle": "Indikatorbeskrivning",
+            "DataSource": "Enhetsundersökningen om äldreomsorg och kommunal hälso- och sjukvård, Socialstyrelsen",
+            "Description": "Andel omsorgspersonal som är undersköterska i hemtjänst, vardagar",
+            "DesiredValue": "Högt",
+            "InputType": "",
+            "Keywords": "Fokusområde 5",
+            "MeasurePeriodInterval": "2024-2026"
+          },
+          {
+            "MBusinessKey": "NKÄ1H",
+            "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/NKA1H_ht_tid_arbete/\">Andel personer 65 år och äldre med hemtjänst som svarat att hemtjänstpersonalen alltid eller oftast har tillräckligt med tid för att utföra sitt arbete. Procent</a></span></div></div>",
+            "DataGenerationDate": 1796342400000.0,
+            "MTypeName": "Andel personer 65 år och äldre med hemtjänst som svarat att hemtjänstpersonalen alltid eller oftast har tillräckligt med tid för att utföra sitt arbete",
+            "MName": "Andel personer 65 år och äldre med hemtjänst som svarat att hemtjänstpersonalen alltid eller oftast har tillräckligt med tid för att utföra sitt arbete",
+            "Unit": "Procent",
+            "AreaName": "Äldreomsorgens utveckling",
+            "LinkIndicatorDescription": "https://www.socialstyrelsen.se/statistik-och-data/indikatorer/indikatorbibliotek/andel-personer-65-ar-och-aldre-med-hemtjanst-som-svarat-att-hemtjanstpersonalen-alltid-eller-oftast-har-tillrackligt-med-tid-for-att-utfora-sitt-arbete",
+            "LinkIndicatorDescriptionTitle": "Indikatorbeskrivning",
+            "DataSource": "\"Vad tycker de äldre om äldreomsorgen?\", Socialstyrelsen",
+            "Description": "Andel personer 65 år och äldre med hemtjänst som svarat att hemtjänstpersonalen alltid eller oftast har tillräckligt med tid för att utföra sitt arbete.",
+            "DesiredValue": "Högt",
+            "InputType": "",
+            "Keywords": "",
+            "MeasurePeriodInterval": "2013-2026"
+          },
+          {
+            "MBusinessKey": "NKÄ1S",
+            "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/NKA1S_sabo_tid_arbete/\">Andel personer 65 år och äldre i särskilt boende för äldre som svarat att personalen alltid eller oftast har tillräckligt med tid för att utföra sitt arbete. Procent</a></span></div></div>",
+            "DataGenerationDate": 1797379200000.0,
+            "MTypeName": "Andel personer 65 år och äldre i särskilt boende för äldre som svarat att personalen alltid eller oftast har tillräckligt med tid för att utföra sitt arbete",
+            "MName": "Andel personer 65 år och äldre i särskilt boende för äldre som svarat att personalen alltid eller oftast har tillräckligt med tid för att utföra sitt arbete",
+            "Unit": "Procent",
+            "AreaName": "Äldreomsorgens utveckling",
+            "LinkIndicatorDescription": "https://www.socialstyrelsen.se/statistik-och-data/indikatorer/indikatorbibliotek/andel-personer-65-ar-och-aldre-i-sarskilt-boende-for-aldre-som-svarat-att-personalen-alltid-eller-oftast-har-tillrackligt-med-tid-for-att-utfora-sitt-arbete",
+            "LinkIndicatorDescriptionTitle": "Indikatorbeskrivning",
+            "DataSource": "\"Vad tycker de äldre om äldreomsorgen?\", Socialstyrelsen",
+            "Description": "Andel personer 65 år och äldre i särskilt boende för äldre som svarat att personalen alltid eller oftast har tillräckligt med tid för att utföra sitt arbete.",
+            "DesiredValue": "Högt",
+            "InputType": "",
+            "Keywords": "",
+            "MeasurePeriodInterval": "2013-2026"
+          },
+          {
+            "MBusinessKey": "ÄK19",
+            "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/AK19_trygga_ht/\">Andel personer 65 år och äldre som svarat att de känner sig mycket eller ganska trygga med att bo hemma med stöd från hemtjänst. Procent</a></span></div></div>",
+            "DataGenerationDate": 1796342400000.0,
+            "MTypeName": "Andel personer 65 år och äldre som svarat att de känner sig mycket eller ganska trygga med att bo hemma med stöd från hemtjänst",
+            "MName": "Andel personer 65 år och äldre som svarat att de känner sig mycket eller ganska trygga med att bo hemma med stöd från hemtjänst",
+            "Unit": "Procent",
+            "AreaName": "Äldreomsorgens utveckling",
+            "LinkIndicatorDescription": "https://www.socialstyrelsen.se/statistik-och-data/indikatorer/indikatorbibliotek/andel-personer-65-ar-och-aldre-som-svarat-att-de-kanner-sig-mycket-eller-ganska-trygga-med-att-bo-hemma-med-stod-fran-hemtjanst",
+            "LinkIndicatorDescriptionTitle": "Indikatorbeskrivning",
+            "DataSource": "\"Vad tycker de äldre om äldreomsorgen?\", Socialstyrelsen",
+            "Description": "Andel personer 65 år och äldre som svarat att de känner sig mycket eller ganska trygga med att bo hemma med stöd från hemtjänst.",
+            "DesiredValue": "Högt",
+            "InputType": "",
+            "Keywords": "",
+            "MeasurePeriodInterval": "2016-2026"
+          },
+          {
+            "MBusinessKey": "ÄK20",
+            "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/AK20_trygga_ab/\">Andel personer 65 år och äldre i särskilt boende för äldre som svarat att de känner sig mycket eller ganska trygga på sitt äldreboende. Procent</a></span></div></div>",
+            "DataGenerationDate": 1796342400000.0,
+            "MTypeName": "Andel personer 65 år och äldre i särskilt boende för äldre som svarat att de känner sig mycket eller ganska trygga på sitt äldreboende",
+            "MName": "Andel personer 65 år och äldre i särskilt boende för äldre som svarat att de känner sig mycket eller ganska trygga på sitt äldreboende",
+            "Unit": "Procent",
+            "AreaName": "Äldreomsorgens utveckling",
+            "LinkIndicatorDescription": "https://www.socialstyrelsen.se/statistik-och-data/indikatorer/indikatorbibliotek/andel-personer-65-ar-och-aldre-i-sarskilt-boende-for-aldre-som-svarat-att-de-kanner-sig-mycket-eller-ganska-trygga-pa-sitt-aldreboende",
+            "LinkIndicatorDescriptionTitle": "Indikatorbeskrivning",
+            "DataSource": "\"Vad tycker de äldre om äldreomsorgen?\", Socialstyrelsen",
+            "Description": "Andel personer 65 år och äldre i särskilt boende för äldre som svarat att de känner sig mycket eller ganska trygga på sitt äldreboende.",
+            "DesiredValue": "Högt",
+            "InputType": "",
+            "Keywords": "",
+            "MeasurePeriodInterval": "2016-2026"
+          },
+          {
+            "MBusinessKey": "ÄK71",
+            "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/AK71_bemotande_ht/\">Andel personer 65 år och äldre med hemtjänst som svarat att hemtjänstpersonalens bemötande alltid eller oftast är bra. Procent</a></span></div></div>",
+            "DataGenerationDate": 1796342400000.0,
+            "MTypeName": "Andel personer 65 år och äldre med hemtjänst som svarat att hemtjänstpersonalens bemötande alltid eller oftast är bra",
+            "MName": "Andel personer 65 år och äldre med hemtjänst som svarat att hemtjänstpersonalens bemötande alltid eller oftast är bra",
+            "Unit": "Procent",
+            "AreaName": "Äldreomsorgens utveckling",
+            "LinkIndicatorDescription": "https://www.socialstyrelsen.se/statistik-och-data/indikatorer/indikatorbibliotek/andel-personer-65-ar-och-aldre-med-hemtjanst-som-svarat-att-hemtjanstpersonalens-bemotande-alltid-eller-oftast-ar-bra",
+            "LinkIndicatorDescriptionTitle": "Indikatorbeskrivning",
+            "DataSource": "\"Vad tycker de äldre om äldreomsorgen?\", Socialstyrelsen",
+            "Description": "Andel personer 65 år och äldre med hemtjänst som svarat att hemtjänstpersonalens bemötande alltid eller oftast är bra.",
+            "DesiredValue": "Högt",
+            "InputType": "",
+            "Keywords": "",
+            "MeasurePeriodInterval": "2016-2026"
+          },
+          {
+            "MBusinessKey": "ÄK72",
+            "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/AK72_bemotande_sabo/\">Andel personer 65 år och äldre i särskilt boende för äldre som svarat att personalens bemötande alltid eller oftast är bra. Procent</a></span></div></div>",
+            "DataGenerationDate": 1796342400000.0,
+            "MTypeName": "Andel personer 65 år och äldre i särskilt boende för äldre som svarat att personalens bemötande alltid eller oftast är bra",
+            "MName": "Andel personer 65 år och äldre i särskilt boende för äldre som svarat att personalens bemötande alltid eller oftast är bra",
+            "Unit": "Procent",
+            "AreaName": "Äldreomsorgens utveckling",
+            "LinkIndicatorDescription": "https://www.socialstyrelsen.se/statistik-och-data/indikatorer/indikatorbibliotek/andel-personer-65-ar-och-aldre-i-sarskilt-boende-for-aldre-som-svarat-att-personalens-bemotande-alltid-eller-oftast-ar-bra",
+            "LinkIndicatorDescriptionTitle": "Indikatorbeskrivning",
+            "DataSource": "\"Vad tycker de äldre om äldreomsorgen?\", Socialstyrelsen",
+            "Description": "Andel personer 65 år och äldre i särskilt boende för äldre som svarat att personalens bemötande alltid eller oftast är bra.",
+            "DesiredValue": "Högt",
+            "InputType": "",
+            "Keywords": "",
+            "MeasurePeriodInterval": "2016-2026"
+          }
+        ],
+        "result_format": "json",
+        "applied_filters": [],
+        "rejected_filters": [
+          {
+            "reason": "not_in_datasource",
+            "column": "GroupTypeName"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,576 @@
+{
+  "key": "socialstyrelsen_analys/NKA|EUÄ32_1/sv",
+  "identifier": "NKA|EUÄ32_1",
+  "language": "sv",
+  "updated": 1796342400000.0,
+  "retrieved_at": "2026-12-21T13:30:57.556942+00:00",
+  "responses": {
+    "cube": {
+      "result": [
+        {
+          "cache_key": "81c345c5c41409e1158e78aec33c5b4f",
+          "cached_dttm": null,
+          "cache_timeout": 86400,
+          "applied_template_filters": [],
+          "annotation_data": {},
+          "error": null,
+          "is_cached": null,
+          "query": "SELECT TOP 20000 [GroupTypeName] AS [GroupTypeName], [GroupName] AS [GroupName], [MeasurementPeriod] AS [MeasurementPeriod], [MeasurementPeriodDate] AS [MeasurementPeriodDate] \nFROM (SELECT \n\t  MBusinessKey\n\t  ,MTypeBusinessKey\n    ,GroupKey\n\t  ,MName\n    ,GroupTypeName\n    ,Indelning_typ_desc\n\t  ,Enhet\n\t  ,Kommun\n\t  ,Region\n    ,[GroupName]\n    ,[MeasurementPeriod]\n\t  ,MeasurementPeriodType\n\t  ,MeasurementPeriodDate\n\t  ,PeriodStartYear\n\t  ,PeriodStartQuarter\n\t  ,IsLastPeriod\n\t  ,LastPeriodFilterFlag\n\t  ,Value\n\t  ,ValueD4\n    ,ValueChar\n    ,[Commentary]\n    ,[DataGenerationDate]\n\tFROM [semantic].[VAI_NKA_Trends]\n) AS virtual_table \nWHERE [MBusinessKey] IN (N'EUÄ32_1') AND [GroupTypeName] IN (N'Riket', N'Region') GROUP BY [GroupTypeName], [GroupName], [MeasurementPeriod], [MeasurementPeriodDate];\n\n",
+          "status": "success",
+          "stacktrace": null,
+          "rowcount": 65,
+          "sql_rowcount": 65,
+          "from_dttm": null,
+          "to_dttm": null,
+          "label_map": {
+            "GroupTypeName": [
+              "GroupTypeName"
+            ],
+            "GroupName": [
+              "GroupName"
+            ],
+            "MeasurementPeriod": [
+              "MeasurementPeriod"
+            ],
+            "MeasurementPeriodDate": [
+              "MeasurementPeriodDate"
+            ]
+          },
+          "colnames": [
+            "GroupTypeName",
+            "GroupName",
+            "MeasurementPeriod",
+            "MeasurementPeriodDate"
+          ],
+          "indexnames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64
+          ],
+          "coltypes": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "data": [
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Blekinge",
+              "MeasurementPeriod": "2024",
+              "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Blekinge",
+              "MeasurementPeriod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Blekinge",
+              "MeasurementPeriod": "2026",
+              "MeasurementPeriodDate": 1798675200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Dalarna",
+              "MeasurementPeriod": "2024",
+              "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Dalarna",
+              "MeasurementPeriod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Dalarna",
+              "MeasurementPeriod": "2026",
+              "MeasurementPeriodDate": 1798675200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Gotland",
+              "MeasurementPeriod": "2024",
+              "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Gotland",
+              "MeasurementPeriod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Gotland",
+              "MeasurementPeriod": "2026",
+              "MeasurementPeriodDate": 1798675200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Gävleborg",
+              "MeasurementPeriod": "2024",
+              "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Gävleborg",
+              "MeasurementPeriod": "2026",
+              "MeasurementPeriodDate": 1798675200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Halland",
+              "MeasurementPeriod": "2024",
+              "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Halland",
+              "MeasurementPeriod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Halland",
+              "MeasurementPeriod": "2026",
+              "MeasurementPeriodDate": 1798675200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Jämtland",
+              "MeasurementPeriod": "2024",
+              "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Jämtland",
+              "MeasurementPeriod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Jämtland",
+              "MeasurementPeriod": "2026",
+              "MeasurementPeriodDate": 1798675200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Jönköping",
+              "MeasurementPeriod": "2024",
+              "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Jönköping",
+              "MeasurementPeriod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Jönköping",
+              "MeasurementPeriod": "2026",
+              "MeasurementPeriodDate": 1798675200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Kalmar",
+              "MeasurementPeriod": "2024",
+              "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Kalmar",
+              "MeasurementPeriod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Kalmar",
+              "MeasurementPeriod": "2026",
+              "MeasurementPeriodDate": 1798675200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Kronoberg",
+              "MeasurementPeriod": "2024",
+              "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Kronoberg",
+              "MeasurementPeriod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Kronoberg",
+              "MeasurementPeriod": "2026",
+              "MeasurementPeriodDate": 1798675200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Norrbotten",
+              "MeasurementPeriod": "2024",
+              "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Norrbotten",
+              "MeasurementPeriod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Norrbotten",
+              "MeasurementPeriod": "2026",
+              "MeasurementPeriodDate": 1798675200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Skåne",
+              "MeasurementPeriod": "2024",
+              "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Skåne",
+              "MeasurementPeriod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Skåne",
+              "MeasurementPeriod": "2026",
+              "MeasurementPeriodDate": 1798675200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Stockholm",
+              "MeasurementPeriod": "2024",
+              "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Stockholm",
+              "MeasurementPeriod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Stockholm",
+              "MeasurementPeriod": "2026",
+              "MeasurementPeriodDate": 1798675200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Södermanland",
+              "MeasurementPeriod": "2024",
+              "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Södermanland",
+              "MeasurementPeriod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Södermanland",
+              "MeasurementPeriod": "2026",
+              "MeasurementPeriodDate": 1798675200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Uppsala",
+              "MeasurementPeriod": "2024",
+              "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Uppsala",
+              "MeasurementPeriod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Uppsala",
+              "MeasurementPeriod": "2026",
+              "MeasurementPeriodDate": 1798675200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Värmland",
+              "MeasurementPeriod": "2024",
+              "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Värmland",
+              "MeasurementPeriod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Värmland",
+              "MeasurementPeriod": "2026",
+              "MeasurementPeriodDate": 1798675200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Västerbotten",
+              "MeasurementPeriod": "2024",
+              "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Västerbotten",
+              "MeasurementPeriod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Västerbotten",
+              "MeasurementPeriod": "2026",
+              "MeasurementPeriodDate": 1798675200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Västernorrland",
+              "MeasurementPeriod": "2024",
+              "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Västernorrland",
+              "MeasurementPeriod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Västernorrland",
+              "MeasurementPeriod": "2026",
+              "MeasurementPeriodDate": 1798675200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Västmanland",
+              "MeasurementPeriod": "2024",
+              "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Västmanland",
+              "MeasurementPeriod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Västmanland",
+              "MeasurementPeriod": "2026",
+              "MeasurementPeriodDate": 1798675200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Västra Götaland",
+              "MeasurementPeriod": "2024",
+              "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Västra Götaland",
+              "MeasurementPeriod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Västra Götaland",
+              "MeasurementPeriod": "2026",
+              "MeasurementPeriodDate": 1798675200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Örebro",
+              "MeasurementPeriod": "2024",
+              "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Örebro",
+              "MeasurementPeriod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Örebro",
+              "MeasurementPeriod": "2026",
+              "MeasurementPeriodDate": 1798675200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Östergötland",
+              "MeasurementPeriod": "2024",
+              "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Östergötland",
+              "MeasurementPeriod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Östergötland",
+              "MeasurementPeriod": "2026",
+              "MeasurementPeriodDate": 1798675200000.0
+            },
+            {
+              "GroupTypeName": "Riket",
+              "GroupName": "Riket",
+              "MeasurementPeriod": "2024",
+              "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Riket",
+              "GroupName": "Riket",
+              "MeasurementPeriod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Riket",
+              "GroupName": "Riket",
+              "MeasurementPeriod": "2026",
+              "MeasurementPeriodDate": 1798675200000.0
+            }
+          ],
+          "result_format": "json",
+          "applied_filters": [
+            {
+              "column": "MBusinessKey"
+            },
+            {
+              "column": "GroupTypeName"
+            }
+          ],
+          "rejected_filters": []
+        }
+      ]
+    }
+  },
+  "derived": {
+    "row": {
+      "MBusinessKey": "EUÄ32_1",
+      "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/EUA32_1_us_ht/\">Andel omsorgspersonal som är undersköterska i hemtjänst, vardagar. Procent</a></span></div></div>",
+      "DataGenerationDate": 1796342400000.0,
+      "MTypeName": "Andel omsorgspersonal som är undersköterska i hemtjänst, vardagar",
+      "MName": "Andel omsorgspersonal som är undersköterska i hemtjänst, vardagar",
+      "Unit": "Procent",
+      "AreaName": "Äldreomsorgens utveckling",
+      "LinkIndicatorDescription": "https://www.socialstyrelsen.se/statistik-och-data/indikatorer/indikatorbibliotek/andel-omsorgspersonal-som-ar-underskoterska-i-hemtjanst-vardagar",
+      "LinkIndicatorDescriptionTitle": "Indikatorbeskrivning",
+      "DataSource": "Enhetsundersökningen om äldreomsorg och kommunal hälso- och sjukvård, Socialstyrelsen",
+      "Description": "Andel omsorgspersonal som är undersköterska i hemtjänst, vardagar",
+      "DesiredValue": "Högt",
+      "InputType": "",
+      "Keywords": "Fokusområde 5",
+      "MeasurePeriodInterval": "2024-2026"
+    },
+    "columns": {
+      "indicator": "MBusinessKey",
+      "level": "GroupTypeName",
+      "code": "GroupName",
+      "period": "MeasurementPeriod",
+      "period_date": "MeasurementPeriodDate",
+      "value": "Value",
+      "status": "Commentary"
+    },
+    "area": {
+      "code": "NKA",
+      "catalogue_id": 176,
+      "catalogue_dataset": "semantic.semantic_VAI_NKA_Landningssida",
+      "values_id": 175,
+      "values_dataset": "semantic.semantic_VAI_NKA_Trender"
+    },
+    "link": {
+      "resolution": "href",
+      "dashboard": {
+        "id": 161,
+        "slug": "EUA32_1_us_ht",
+        "title": "Andel omsorgspersonal som är undersköterska i hemtjänst, vardagar",
+        "published": true,
+        "tags": [
+          "OMR: NKÄ",
+          "VAI",
+          "owner:1",
+          "owner:13",
+          "type:dashboard"
+        ]
+      }
+    },
+    "subject_label": "Äldreomsorgens utveckling"
+  }
+}

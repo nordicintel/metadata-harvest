@@ -1,0 +1,89 @@
+{
+  "columns": {
+    "indicator": "MBusinessKey",
+    "level": "GroupTypeName",
+    "code": "GroupName",
+    "period": "MeasurementPeriod",
+    "period_date": "MeasurementPeriodDate",
+    "value": "Value",
+    "status": "Commentary"
+  },
+  "body": {
+    "result": [
+      {
+        "cache_key": "27a25a57bc9b8b36d522db87ddb5dcdc",
+        "cached_dttm": null,
+        "cache_timeout": 86400,
+        "applied_template_filters": [],
+        "annotation_data": {},
+        "error": null,
+        "is_cached": null,
+        "query": "SELECT TOP 1 [MBusinessKey] AS [MBusinessKey], [GroupTypeName] AS [GroupTypeName], [GroupName] AS [GroupName], [MeasurementPeriod] AS [MeasurementPeriod], [MeasurementPeriodDate] AS [MeasurementPeriodDate], [Value] AS [Value], [Commentary] AS [Commentary] \nFROM (SELECT \n\t  MBusinessKey\n\t  ,MTypeBusinessKey\n    ,GroupKey\n\t  ,MName\n    ,GroupTypeName\n    ,Indelning_typ_desc\n\t  ,Enhet\n\t  ,Kommun\n\t  ,Region\n    ,[GroupName]\n    ,[MeasurementPeriod]\n\t  ,MeasurementPeriodType\n\t  ,MeasurementPeriodDate\n\t  ,PeriodStartYear\n\t  ,PeriodStartQuarter\n\t  ,IsLastPeriod\n\t  ,LastPeriodFilterFlag\n\t  ,Value\n\t  ,ValueD4\n    ,ValueChar\n    ,[Commentary]\n    ,[DataGenerationDate]\n\tFROM [semantic].[VAI_NKA_Trends]\n) AS virtual_table GROUP BY [MBusinessKey], [GroupTypeName], [GroupName], [MeasurementPeriod], [MeasurementPeriodDate], [Value], [Commentary];\n\n",
+        "status": "success",
+        "stacktrace": null,
+        "rowcount": 1,
+        "sql_rowcount": 1,
+        "from_dttm": null,
+        "to_dttm": null,
+        "label_map": {
+          "MBusinessKey": [
+            "MBusinessKey"
+          ],
+          "GroupTypeName": [
+            "GroupTypeName"
+          ],
+          "GroupName": [
+            "GroupName"
+          ],
+          "MeasurementPeriod": [
+            "MeasurementPeriod"
+          ],
+          "MeasurementPeriodDate": [
+            "MeasurementPeriodDate"
+          ],
+          "Value": [
+            "Value"
+          ],
+          "Commentary": [
+            "Commentary"
+          ]
+        },
+        "colnames": [
+          "MBusinessKey",
+          "GroupTypeName",
+          "GroupName",
+          "MeasurementPeriod",
+          "MeasurementPeriodDate",
+          "Value",
+          "Commentary"
+        ],
+        "indexnames": [
+          0
+        ],
+        "coltypes": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        "data": [
+          {
+            "MBusinessKey": "OJ031",
+            "GroupTypeName": null,
+            "GroupName": null,
+            "MeasurementPeriod": null,
+            "MeasurementPeriodDate": null,
+            "Value": null,
+            "Commentary": ""
+          }
+        ],
+        "result_format": "json",
+        "applied_filters": [],
+        "rejected_filters": []
+      }
+    ]
+  }
+}
