@@ -2,15 +2,15 @@
   "key": "fohm/ExamgymnSocek.px/sv",
   "identifier": "ExamgymnSocek.px",
   "language": "sv",
-  "updated": "2026-03-06",
-  "retrieved_at": "2026-10-17T07:02:27.018331+00:00",
+  "updated": "2026-12-21",
+  "retrieved_at": "2026-12-22T10:09:26.862523+00:00",
   "responses": {
     "metadata": {
       "title": "Gymnasieexamen efter socioekonomisk områdestyp, kön och år. Andel (procent).",
       "variables": [
         {
-          "code": "Områdestyp",
-          "text": "Områdestyp",
+          "code": "Socioekonomisk områdestyp",
+          "text": "Socioekonomisk områdestyp",
           "values": [
             "1+2+3+4+5",
             "1",
@@ -26,13 +26,14 @@
             "Socioekonomiskt blandade områden",
             "Goda socioekonomiska förutsättningar",
             "Mycket goda socioekonomiska förutsättningar"
-          ]
+          ],
+          "elimination": true
         },
         {
           "code": "Kön",
           "text": "Kön",
           "values": [
-            "3",
+            "1+2",
             "1",
             "2"
           ],
@@ -40,7 +41,8 @@
             "Totalt",
             "Flickor",
             "Pojkar"
-          ]
+          ],
+          "elimination": true
         },
         {
           "code": "År",
@@ -56,7 +58,8 @@
             "2022",
             "2023",
             "2024",
-            "2025"
+            "2025",
+            "2026"
           ],
           "valueTexts": [
             "2015",
@@ -69,7 +72,8 @@
             "2022",
             "2023",
             "2024",
-            "2025"
+            "2025",
+            "2026"
           ],
           "time": true
         }
@@ -123,14 +127,14 @@
           ],
           "database_id": "A_Folkhalsodata",
           "path": "/A_Mo8/2_Kompetens/02Lutbsyss/02.12Examgymn",
-          "published": "2026-03-06",
+          "published": "2026-12-21",
           "score": 1.0,
           "title": "Gymnasieexamen efter socioekonomisk områdestyp, kön och år. Andel (procent).",
           "web_url": "https://fohm-app.folkhalsomyndigheten.se/Folkhalsodata/pxweb/sv/A_Folkhalsodata/A_Folkhalsodata__A_Mo8__2_Kompetens__02Lutbsyss__02.12Examgymn/ExamgymnSocek.px/"
         }
       ],
       "provider_code": "fohm",
-      "published": "2026-03-06",
+      "published": "2026-12-21",
       "score": 1.0,
       "title": "Gymnasieexamen efter socioekonomisk områdestyp, kön och år. Andel (procent).",
       "web_url": "https://fohm-app.folkhalsomyndigheten.se/Folkhalsodata/pxweb/sv/A_Folkhalsodata/A_Folkhalsodata__A_Mo8__2_Kompetens__02Lutbsyss__02.12Examgymn/ExamgymnSocek.px/"
@@ -146,12 +150,12 @@
   "derived": {
     "samples": [
       {
-        "label": "Gymnasieexamen efter socioekonomisk områdestyp, kön och år. efter Områdestyp, Kön och År",
+        "label": "Gymnasieexamen inom 4 år efter socioekonomisk områdestyp, kön och år. efter Socioekonomisk områdestyp, Kön och År",
         "source": "SCB",
-        "updated": "2026-03-06T07:00:00Z",
+        "updated": "2026-12-20T23:00:00Z",
         "note": [
-          "Andel elever som slutfört sin gymnasieexamen inom fyra år efter påbörjad gymnasieutbildning.",
-          "Områdestyperna används för att ge en indikation på olika socioekonomiska förutsättningar i varje regionalt statistikområde (RegSO).\r\nFöljande fem områdestyper används:\r\nOmrådestyp 1 - Områden med stora socioekonomiska utmaningar\r\nOmrådestyp 2 - Områden med socioekonomiska utmaningar\r\nOmrådestyp 3 - Socioekonomiskt blandade områden\r\nOmrådestyp 4 - Områden med goda socioekonomiska förutsättningar\r\nOmrådestyp 5 - Områden med mycket goda socioekonomiska förutsättningar"
+          "Tidsserien startar 2015 på grund av övergång från den gamla till den \r\nnya gymnasieskolan. Slutbetyg i den gamla gymnasieskolan och\r\nyrkesexamen i den nya gymnasieskolan är inte direkt jämförbara.",
+          "Hushållets disponibla inkomst per konsumtionsenhet är fördelad i fem \r\nlika stora grupper, så kallade kvintiler.\r\n"
         ],
         "role": {
           "time": [
@@ -160,8 +164,8 @@
           "metric": []
         },
         "dimension": {
-          "Områdestyp": {
-            "label": "Områdestyp",
+          "Socioekonomisk områdestyp": {
+            "label": "Socioekonomisk områdestyp",
             "category": {
               "label": {
                 "1+2+3+4+5": "Totalt",
@@ -169,7 +173,8 @@
               }
             },
             "extension": {
-              "elimination": false,
+              "elimination": true,
+              "eliminationValueCode": "1+2+3+4+5",
               "show": "value"
             }
           },
@@ -177,12 +182,13 @@
             "label": "Kön",
             "category": {
               "label": {
-                "3": "Totalt",
+                "1+2": "Totalt",
                 "1": "Flickor"
               }
             },
             "extension": {
-              "elimination": false,
+              "elimination": true,
+              "eliminationValueCode": "1+2",
               "show": "value"
             }
           },
@@ -206,7 +212,7 @@
             "official-statistics": false,
             "aggregallowed": true,
             "language": "sv",
-            "contents": "Gymnasieexamen efter socioekonomisk områdestyp, kön och år.",
+            "contents": "Gymnasieexamen inom 4 år efter socioekonomisk områdestyp, kön och år.",
             "description": "Gymnasieexamen efter socioekonomisk områdestyp, kön och år. Andel (procent).",
             "descriptiondefault": true,
             "heading": [
@@ -214,7 +220,7 @@
               "År"
             ],
             "stub": [
-              "Områdestyp"
+              "Socioekonomisk områdestyp"
             ],
             "matrix": "ExamgymnSocek",
             "subject-code": "mo2.12",
@@ -234,19 +240,19 @@
                     "EliminatedValue": 0
                   },
                   "label": {
-                    "EliminatedValue": "Gymnasieexamen efter socioekonomisk områdestyp, kön och år."
+                    "EliminatedValue": "Gymnasieexamen inom 4 år efter socioekonomisk områdestyp, kön och år."
                   },
                   "unit": {
                     "EliminatedValue": {
                       "base": "Andel",
-                      "decimals": 1
+                      "decimals": 5
                     }
                   }
                 },
                 "extension": {
                   "elimination": true,
                   "refperiod": {
-                    "EliminatedValue": "2015-2025"
+                    "EliminatedValue": "2015-2026"
                   }
                 }
               }
@@ -260,12 +266,12 @@
         }
       },
       {
-        "label": "Gymnasieexamen efter socioekonomisk områdestyp, kön och år. efter Områdestyp, Kön och År",
+        "label": "Gymnasieexamen inom 4 år efter socioekonomisk områdestyp, kön och år. efter Socioekonomisk områdestyp, Kön och År",
         "source": "SCB",
-        "updated": "2026-03-06T07:00:00Z",
+        "updated": "2026-12-20T23:00:00Z",
         "note": [
-          "Andel elever som slutfört sin gymnasieexamen inom fyra år efter påbörjad gymnasieutbildning.",
-          "Områdestyperna används för att ge en indikation på olika socioekonomiska förutsättningar i varje regionalt statistikområde (RegSO).\r\nFöljande fem områdestyper används:\r\nOmrådestyp 1 - Områden med stora socioekonomiska utmaningar\r\nOmrådestyp 2 - Områden med socioekonomiska utmaningar\r\nOmrådestyp 3 - Socioekonomiskt blandade områden\r\nOmrådestyp 4 - Områden med goda socioekonomiska förutsättningar\r\nOmrådestyp 5 - Områden med mycket goda socioekonomiska förutsättningar"
+          "Tidsserien startar 2015 på grund av övergång från den gamla till den \r\nnya gymnasieskolan. Slutbetyg i den gamla gymnasieskolan och\r\nyrkesexamen i den nya gymnasieskolan är inte direkt jämförbara.",
+          "Hushållets disponibla inkomst per konsumtionsenhet är fördelad i fem \r\nlika stora grupper, så kallade kvintiler.\r\n"
         ],
         "role": {
           "time": [
@@ -274,8 +280,8 @@
           "metric": []
         },
         "dimension": {
-          "Områdestyp": {
-            "label": "Områdestyp",
+          "Socioekonomisk områdestyp": {
+            "label": "Socioekonomisk områdestyp",
             "category": {
               "label": {
                 "2": "Socioekonomiska utmaningar",
@@ -293,11 +299,12 @@
             "label": "Kön",
             "category": {
               "label": {
-                "3": "Totalt"
+                "1+2": "Totalt"
               }
             },
             "extension": {
-              "elimination": false,
+              "elimination": true,
+              "eliminationValueCode": "1+2",
               "show": "value"
             }
           },
@@ -320,7 +327,7 @@
             "official-statistics": false,
             "aggregallowed": true,
             "language": "sv",
-            "contents": "Gymnasieexamen efter socioekonomisk områdestyp, kön och år.",
+            "contents": "Gymnasieexamen inom 4 år efter socioekonomisk områdestyp, kön och år.",
             "description": "Gymnasieexamen efter socioekonomisk områdestyp, kön och år. Andel (procent).",
             "descriptiondefault": true,
             "heading": [
@@ -328,7 +335,7 @@
               "År"
             ],
             "stub": [
-              "Områdestyp"
+              "Socioekonomisk områdestyp"
             ],
             "matrix": "ExamgymnSocek",
             "subject-code": "mo2.12",
@@ -348,19 +355,19 @@
                     "EliminatedValue": 0
                   },
                   "label": {
-                    "EliminatedValue": "Gymnasieexamen efter socioekonomisk områdestyp, kön och år."
+                    "EliminatedValue": "Gymnasieexamen inom 4 år efter socioekonomisk områdestyp, kön och år."
                   },
                   "unit": {
                     "EliminatedValue": {
                       "base": "Andel",
-                      "decimals": 1
+                      "decimals": 5
                     }
                   }
                 },
                 "extension": {
                   "elimination": true,
                   "refperiod": {
-                    "EliminatedValue": "2015-2025"
+                    "EliminatedValue": "2015-2026"
                   }
                 }
               }
@@ -374,12 +381,12 @@
         }
       },
       {
-        "label": "Gymnasieexamen efter socioekonomisk områdestyp, kön och år. efter Områdestyp, Kön och År",
+        "label": "Gymnasieexamen inom 4 år efter socioekonomisk områdestyp, kön och år. efter Socioekonomisk områdestyp, Kön och År",
         "source": "SCB",
-        "updated": "2026-03-06T07:00:00Z",
+        "updated": "2026-12-20T23:00:00Z",
         "note": [
-          "Andel elever som slutfört sin gymnasieexamen inom fyra år efter påbörjad gymnasieutbildning.",
-          "Områdestyperna används för att ge en indikation på olika socioekonomiska förutsättningar i varje regionalt statistikområde (RegSO).\r\nFöljande fem områdestyper används:\r\nOmrådestyp 1 - Områden med stora socioekonomiska utmaningar\r\nOmrådestyp 2 - Områden med socioekonomiska utmaningar\r\nOmrådestyp 3 - Socioekonomiskt blandade områden\r\nOmrådestyp 4 - Områden med goda socioekonomiska förutsättningar\r\nOmrådestyp 5 - Områden med mycket goda socioekonomiska förutsättningar"
+          "Tidsserien startar 2015 på grund av övergång från den gamla till den \r\nnya gymnasieskolan. Slutbetyg i den gamla gymnasieskolan och\r\nyrkesexamen i den nya gymnasieskolan är inte direkt jämförbara.",
+          "Hushållets disponibla inkomst per konsumtionsenhet är fördelad i fem \r\nlika stora grupper, så kallade kvintiler.\r\n"
         ],
         "role": {
           "time": [
@@ -388,15 +395,16 @@
           "metric": []
         },
         "dimension": {
-          "Områdestyp": {
-            "label": "Områdestyp",
+          "Socioekonomisk områdestyp": {
+            "label": "Socioekonomisk områdestyp",
             "category": {
               "label": {
                 "1+2+3+4+5": "Totalt"
               }
             },
             "extension": {
-              "elimination": false,
+              "elimination": true,
+              "eliminationValueCode": "1+2+3+4+5",
               "show": "value"
             }
           },
@@ -431,7 +439,7 @@
             "official-statistics": false,
             "aggregallowed": true,
             "language": "sv",
-            "contents": "Gymnasieexamen efter socioekonomisk områdestyp, kön och år.",
+            "contents": "Gymnasieexamen inom 4 år efter socioekonomisk områdestyp, kön och år.",
             "description": "Gymnasieexamen efter socioekonomisk områdestyp, kön och år. Andel (procent).",
             "descriptiondefault": true,
             "heading": [
@@ -439,7 +447,7 @@
               "År"
             ],
             "stub": [
-              "Områdestyp"
+              "Socioekonomisk områdestyp"
             ],
             "matrix": "ExamgymnSocek",
             "subject-code": "mo2.12",
@@ -459,19 +467,19 @@
                     "EliminatedValue": 0
                   },
                   "label": {
-                    "EliminatedValue": "Gymnasieexamen efter socioekonomisk områdestyp, kön och år."
+                    "EliminatedValue": "Gymnasieexamen inom 4 år efter socioekonomisk områdestyp, kön och år."
                   },
                   "unit": {
                     "EliminatedValue": {
                       "base": "Andel",
-                      "decimals": 1
+                      "decimals": 5
                     }
                   }
                 },
                 "extension": {
                   "elimination": true,
                   "refperiod": {
-                    "EliminatedValue": "2015-2025"
+                    "EliminatedValue": "2015-2026"
                   }
                 }
               }
@@ -485,12 +493,12 @@
         }
       },
       {
-        "label": "Gymnasieexamen efter socioekonomisk områdestyp, kön och år. efter Områdestyp, Kön och År",
+        "label": "Gymnasieexamen inom 4 år efter socioekonomisk områdestyp, kön och år. efter Socioekonomisk områdestyp, Kön och År",
         "source": "SCB",
-        "updated": "2026-03-06T07:00:00Z",
+        "updated": "2026-12-20T23:00:00Z",
         "note": [
-          "Andel elever som slutfört sin gymnasieexamen inom fyra år efter påbörjad gymnasieutbildning.",
-          "Områdestyperna används för att ge en indikation på olika socioekonomiska förutsättningar i varje regionalt statistikområde (RegSO).\r\nFöljande fem områdestyper används:\r\nOmrådestyp 1 - Områden med stora socioekonomiska utmaningar\r\nOmrådestyp 2 - Områden med socioekonomiska utmaningar\r\nOmrådestyp 3 - Socioekonomiskt blandade områden\r\nOmrådestyp 4 - Områden med goda socioekonomiska förutsättningar\r\nOmrådestyp 5 - Områden med mycket goda socioekonomiska förutsättningar"
+          "Tidsserien startar 2015 på grund av övergång från den gamla till den \r\nnya gymnasieskolan. Slutbetyg i den gamla gymnasieskolan och\r\nyrkesexamen i den nya gymnasieskolan är inte direkt jämförbara.",
+          "Hushållets disponibla inkomst per konsumtionsenhet är fördelad i fem \r\nlika stora grupper, så kallade kvintiler.\r\n"
         ],
         "role": {
           "time": [
@@ -499,15 +507,16 @@
           "metric": []
         },
         "dimension": {
-          "Områdestyp": {
-            "label": "Områdestyp",
+          "Socioekonomisk områdestyp": {
+            "label": "Socioekonomisk områdestyp",
             "category": {
               "label": {
                 "1+2+3+4+5": "Totalt"
               }
             },
             "extension": {
-              "elimination": false,
+              "elimination": true,
+              "eliminationValueCode": "1+2+3+4+5",
               "show": "value"
             }
           },
@@ -515,11 +524,12 @@
             "label": "Kön",
             "category": {
               "label": {
-                "3": "Totalt"
+                "1+2": "Totalt"
               }
             },
             "extension": {
-              "elimination": false,
+              "elimination": true,
+              "eliminationValueCode": "1+2",
               "show": "value"
             }
           },
@@ -535,7 +545,8 @@
                 "2022": "2022",
                 "2023": "2023",
                 "2024": "2024",
-                "2025": "2025"
+                "2025": "2025",
+                "2026": "2026"
               }
             },
             "extension": {
@@ -550,7 +561,7 @@
             "official-statistics": false,
             "aggregallowed": true,
             "language": "sv",
-            "contents": "Gymnasieexamen efter socioekonomisk områdestyp, kön och år.",
+            "contents": "Gymnasieexamen inom 4 år efter socioekonomisk områdestyp, kön och år.",
             "description": "Gymnasieexamen efter socioekonomisk områdestyp, kön och år. Andel (procent).",
             "descriptiondefault": true,
             "heading": [
@@ -558,7 +569,7 @@
               "År"
             ],
             "stub": [
-              "Områdestyp"
+              "Socioekonomisk områdestyp"
             ],
             "matrix": "ExamgymnSocek",
             "subject-code": "mo2.12",
@@ -578,19 +589,19 @@
                     "EliminatedValue": 0
                   },
                   "label": {
-                    "EliminatedValue": "Gymnasieexamen efter socioekonomisk områdestyp, kön och år."
+                    "EliminatedValue": "Gymnasieexamen inom 4 år efter socioekonomisk områdestyp, kön och år."
                   },
                   "unit": {
                     "EliminatedValue": {
                       "base": "Andel",
-                      "decimals": 1
+                      "decimals": 5
                     }
                   }
                 },
                 "extension": {
                   "elimination": true,
                   "refperiod": {
-                    "EliminatedValue": "2015-2025"
+                    "EliminatedValue": "2015-2026"
                   }
                 }
               }
@@ -608,7 +619,7 @@
       {
         "query": [
           {
-            "code": "Områdestyp",
+            "code": "Socioekonomisk områdestyp",
             "selection": {
               "filter": "item",
               "values": [
@@ -622,7 +633,7 @@
             "selection": {
               "filter": "item",
               "values": [
-                "3",
+                "1+2",
                 "1"
               ]
             }
@@ -645,7 +656,7 @@
       {
         "query": [
           {
-            "code": "Områdestyp",
+            "code": "Socioekonomisk områdestyp",
             "selection": {
               "filter": "item",
               "values": [
@@ -661,7 +672,7 @@
             "selection": {
               "filter": "item",
               "values": [
-                "3"
+                "1+2"
               ]
             }
           },
@@ -682,7 +693,7 @@
       {
         "query": [
           {
-            "code": "Områdestyp",
+            "code": "Socioekonomisk områdestyp",
             "selection": {
               "filter": "item",
               "values": [
@@ -716,7 +727,7 @@
       {
         "query": [
           {
-            "code": "Områdestyp",
+            "code": "Socioekonomisk områdestyp",
             "selection": {
               "filter": "item",
               "values": [
@@ -729,7 +740,7 @@
             "selection": {
               "filter": "item",
               "values": [
-                "3"
+                "1+2"
               ]
             }
           },
@@ -746,7 +757,8 @@
                 "2022",
                 "2023",
                 "2024",
-                "2025"
+                "2025",
+                "2026"
               ]
             }
           }
