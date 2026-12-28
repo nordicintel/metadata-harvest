@@ -3,19 +3,19 @@
   "identifier": "PS|EUÄ32_1",
   "language": "sv",
   "updated": null,
-  "retrieved_at": "2026-10-16T17:17:47.454206+00:00",
+  "retrieved_at": "2026-12-28T14:49:51.741019+00:00",
   "responses": {
     "cube": {
       "result": [
         {
-          "cache_key": "72af8e7bf665b52c6d1010b4abeac5ec",
+          "cache_key": "b02498273d604926cde903ce04764eb8",
           "cached_dttm": null,
           "cache_timeout": 86400,
           "applied_template_filters": [],
           "annotation_data": {},
           "error": null,
           "is_cached": null,
-          "query": "SELECT TOP 20000 [GroupTypeName] AS [GroupTypeName], [GroupName] AS [GroupName], [Kön] AS [Kön], [Ålder] AS [Ålder], [Measurementperiodtype] AS [Measurementperiodtype], [Mätperiod] AS [Mätperiod], [MeasurementPeriodDate] AS [MeasurementPeriodDate] \nFROM (SELECT \n\t  MBusinessKey\n    ,Version\n\t  ,GroupKey\n\t  ,MTypeBusinessKey\n    ,MTypeName as Namn_MåttTyp\n\t  ,MName as Namn_Mått\n\t\t,GroupTypeName\n\t\t,Indelning_typ_desc\n\t\t,Enhet\n\t\t,Kommun\n\t\t,Region\n    ,GroupName\n    ,MeasurementPeriod as Mätperiod\n\t  ,Measurementperiodtype\n\t  ,MeasurementPeriodDate\n\t  ,PeriodStartYear\n\t  ,PeriodStartQuarter\n    ,IsLastPeriod\n\t  ,LastPeriodFilterFlag\n    ,Age as Ålder\n    ,Gender as Kön\n  \t,concat(GroupName, '; ', Age, '; ', Gender) as LegendBase\n    ,ValueD0\n\t  ,ValueD1\n\t  ,Value as Värde\n    ,ValueD3\n    ,ValueD4\n        ,ValueChar\n    ,numerator as Täljare\n\t  ,denominator as Nämnare\n\t  ,cihigh as KI_HögreGräns\n\t  ,cilow as KI_LägreGräns\n\t  ,Quartile1 as Kvartil1\n\t  ,Quartile2 as Median\n\t  ,Quartile3 as Kvartil3\n\t  ,MinValue as MinVärde\n\t  ,Percentile10 as Percentil10\n\t  ,Percentile90 as Percentil90\n\t  ,MaxValue as MaxVärde\n    ,DataGenerationDate\n    ,Commentary as Kommentar\n\tFROM [semantic].[VAI_PS_Trends]\n) AS virtual_table \nWHERE [MBusinessKey] IN (N'EUÄ32_1') AND [GroupTypeName] IN (N'Riket', N'Region') GROUP BY [GroupTypeName], [GroupName], [Kön], [Ålder], [Measurementperiodtype], [Mätperiod], [MeasurementPeriodDate];\n\n",
+          "query": "SELECT TOP 20000 [GroupTypeName] AS [GroupTypeName], [GroupName] AS [GroupName], [Kön] AS [Kön], [Ålder] AS [Ålder], [Measurementperiodtype] AS [Measurementperiodtype], [Mätperiod] AS [Mätperiod], [MeasurementPeriodDate] AS [MeasurementPeriodDate] \nFROM (SELECT \n\t  MBusinessKey\n    ,Version\n\t  ,GroupKey\n\t  ,MTypeBusinessKey\n    ,MTypeName as Namn_MåttTyp\n\t  ,MName as Namn_Mått\n\t\t,GroupTypeName\n\t\t,Indelning_typ_desc\n\t\t,Enhet\n\t\t,Kommun\n\t\t,Region\n    ,GroupName\n    ,MeasurementPeriod as Mätperiod\n\t  ,Measurementperiodtype\n\t  ,MeasurementPeriodDate\n\t  ,PeriodStartYear\n\t  ,PeriodStartQuarter\n    ,IsLastPeriod\n\t  ,LastPeriodFilterFlag\n    ,Age as Ålder\n    ,Gender as Kön\n  \t,concat(GroupName, '; ', Age, '; ', Gender) as LegendBase\n\t  ,Value as Värde\n\t  ,ValueD4\n    ,ValueChar\n    ,crude\n    ,numerator as Täljare\n\t  ,denominator as Nämnare\n\t  ,cihigh as KI_HögreGräns\n\t  ,cilow as KI_LägreGräns\n\t  ,Quartile1 as Kvartil1\n\t  ,Quartile2 as Median\n\t  ,Quartile3 as Kvartil3\n\t  ,MinValue as MinVärde\n\t  ,Percentile10 as Percentil10\n\t  ,Percentile90 as Percentil90\n\t  ,MaxValue as MaxVärde\n    ,DataGenerationDate\n    ,Commentary as Kommentar\n\tFROM [semantic].[VAI_PS_Trends]\n) AS virtual_table \nWHERE [MBusinessKey] IN (N'EUÄ32_1') AND [GroupTypeName] IN (N'Riket', N'Region') GROUP BY [GroupTypeName], [GroupName], [Kön], [Ålder], [Measurementperiodtype], [Mätperiod], [MeasurementPeriodDate];\n\n",
           "status": "success",
           "stacktrace": null,
           "rowcount": 0,

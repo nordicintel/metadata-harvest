@@ -29,8 +29,8 @@
         "query": "SELECT TOP 1000 [MBusinessKey] AS [MBusinessKey], [HrefIndicatorDashboard] AS [HrefIndicatorDashboard], [DataGenerationDate] AS [DataGenerationDate], [MTypeName] AS [MTypeName], [MName] AS [MName], [Unit] AS [Unit], [AreaName] AS [AreaName], [LinkIndicatorDescription] AS [LinkIndicatorDescription], [LinkIndicatorDescriptionTitle] AS [LinkIndicatorDescriptionTitle], [DataSource] AS [DataSource], [Description] AS [Description], [DesiredValue] AS [DesiredValue], [InputType] AS [InputType], [Keywords] AS [Keywords], [MeasurePeriodInterval] AS [MeasurePeriodInterval] \nFROM (select\n\t  MBusinessKey\n\t  ,MTypeBusinessKey\n\t  ,MName\n    ,MTypeName\n    ,InputType\n    ,AreaName\n\t    ,[semantic].[HrefIndicatorDashboard](\n                                          'dataanalys.socialstyrelsen.se',\n                                          URLslugDashboardTitle, \n                                          Unit, \n                                          UrlslugDashboard\n        ) as HrefIndicatorDashboard   \n      ,[semantic].[LinkAreaDashboard]('dataanalys.socialstyrelsen.se', URLslugStartpageDashboard) as LinkStartPageDashboard\n      ,LinkStartPageDashboardTitle\n\t  ,LinkIndicatorDescription\n\t  ,LinkIndicatorDescriptionTitle\n\t  ,LinkAreaDescription\n\t  ,LinkAreaDescriptionTitle\n      ,[Unit]\n\t  \t,mattenhet_kort\n      ,[Description]\n      ,[TypeDescription]\n      ,[DesiredValue]\n      ,[DataSource]\n      ,[Keywords]\n      ,[FirstYear]\n      ,[LastYear]\n\t    , MeasurePeriodInterval\n\t    ,MeasurementPeriodType\n      ,[LastValue]\n      ,[FirstValue]\n      ,[UnitChangeFirstValue]\n      ,[UnitChangePreviousValue]\n      ,[FörändringFörstaMätåret]\n      ,[FörändringFörraMätåret]\n      ,[DataGenerationDate]\nfrom [semantic].[VAI_PS_GroupStats_LastObs]\n) AS virtual_table GROUP BY [MBusinessKey], [HrefIndicatorDashboard], [DataGenerationDate], [MTypeName], [MName], [Unit], [AreaName], [LinkIndicatorDescription], [LinkIndicatorDescriptionTitle], [DataSource], [Description], [DesiredValue], [InputType], [Keywords], [MeasurePeriodInterval];\n\n",
         "status": "success",
         "stacktrace": null,
-        "rowcount": 32,
-        "sql_rowcount": 32,
+        "rowcount": 33,
+        "sql_rowcount": 33,
         "from_dttm": null,
         "to_dttm": null,
         "label_map": {
@@ -129,7 +129,8 @@
           28,
           29,
           30,
-          31
+          31,
+          32
         ],
         "coltypes": [
           1,
@@ -220,7 +221,7 @@
           {
             "MBusinessKey": "PS12",
             "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/PS12_multidisc_konf_lungcancer/\">Multidisciplinär konferens vid lungcancer. Procent</a></span></div></div>",
-            "DataGenerationDate": 1754352000000.0,
+            "DataGenerationDate": 1796688000000.0,
             "MTypeName": "Multidisciplinär konferens vid lungcancer",
             "MName": "Multidisciplinär konferens vid lungcancer",
             "Unit": "Procent",
@@ -232,12 +233,12 @@
             "DesiredValue": "högt",
             "InputType": "",
             "Keywords": "Fokusområde 2",
-            "MeasurePeriodInterval": "2014-2024"
+            "MeasurePeriodInterval": "2015-2025"
           },
           {
             "MBusinessKey": "PS20",
             "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/PS20_overbelaggningar_sv/\">Överbeläggningar i somatisk slutenvård. Per 100 disponibla vårdplatser</a></span></div></div>",
-            "DataGenerationDate": 1754352000000.0,
+            "DataGenerationDate": 1796688000000.0,
             "MTypeName": "Överbeläggningar i somatisk slutenvård",
             "MName": "Överbeläggningar i somatisk slutenvård",
             "Unit": "Per 100 disponibla vårdplatser",
@@ -249,7 +250,7 @@
             "DesiredValue": "lågt",
             "InputType": "",
             "Keywords": "Fokusområde 3",
-            "MeasurePeriodInterval": "2014-2024"
+            "MeasurePeriodInterval": "2015-2025"
           },
           {
             "MBusinessKey": "PS217",
@@ -288,7 +289,7 @@
           {
             "MBusinessKey": "PS24",
             "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/PS24_trombolys_30min_stroke/\">Trombolys inom 30 minuter vid stroke. Procent</a></span></div></div>",
-            "DataGenerationDate": 1754352000000.0,
+            "DataGenerationDate": 1796688000000.0,
             "MTypeName": "Trombolys inom 30 minuter vid stroke",
             "MName": "Trombolys inom 30 minuter vid stroke",
             "Unit": "Procent",
@@ -300,12 +301,12 @@
             "DesiredValue": "högt",
             "InputType": "",
             "Keywords": "Fokusområde 3",
-            "MeasurePeriodInterval": "2018-2024"
+            "MeasurePeriodInterval": "2018-2025"
           },
           {
             "MBusinessKey": "PS25",
             "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/PS25_tillganglighet_bup/\">Startade utredningar och behandlingar inom 30 dagar i barn- och ungdomspsykiatri. Procent</a></span></div></div>",
-            "DataGenerationDate": 1754352000000.0,
+            "DataGenerationDate": 1796688000000.0,
             "MTypeName": "Startade utredningar och behandlingar inom 30 dagar i barn- och ungdomspsykiatri",
             "MName": "Startade utredningar och behandlingar inom 30 dagar i barn- och ungdomspsykiatri",
             "Unit": "Procent",
@@ -317,12 +318,12 @@
             "DesiredValue": "högt",
             "InputType": "",
             "Keywords": "Fokusområde 3",
-            "MeasurePeriodInterval": "2021-2024"
+            "MeasurePeriodInterval": "2021-2025"
           },
           {
             "MBusinessKey": "PS26",
             "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/PS26_responstid_amulans/\">Responstid för ambulans vid prio 1-larm. Mediantid i minuter</a></span></div></div>",
-            "DataGenerationDate": 1754352000000.0,
+            "DataGenerationDate": 1796688000000.0,
             "MTypeName": "Responstid för ambulans vid prio 1-larm",
             "MName": "Responstid för ambulans vid prio 1-larm",
             "Unit": "Mediantid i minuter",
@@ -334,12 +335,12 @@
             "DesiredValue": "lågt",
             "InputType": "",
             "Keywords": "Fokusområde 3",
-            "MeasurePeriodInterval": "2014-2024"
+            "MeasurePeriodInterval": "2015-2025"
           },
           {
             "MBusinessKey": "PS27",
             "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/PS27_systematiskt_ps_arbete/\">Regelbundna möten för systematiskt patientsäkerhetsarbete (Kommun). Procent</a></span></div></div>",
-            "DataGenerationDate": 1757980800000.0,
+            "DataGenerationDate": 1797984000000.0,
             "MTypeName": "Regelbundna möten för systematiskt patientsäkerhetsarbete (Kommun)",
             "MName": "Regelbundna möten för systematiskt patientsäkerhetsarbete (Kommun)",
             "Unit": "Procent",
@@ -351,12 +352,12 @@
             "DesiredValue": "högt",
             "InputType": "",
             "Keywords": "Fokusområde 4",
-            "MeasurePeriodInterval": "2021-2025"
+            "MeasurePeriodInterval": "2021-2026"
           },
           {
             "MBusinessKey": "PS28",
             "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/PS28_patmedverkan_kom_ps_arbete/\">Patientmedverkan i kommunens systematiska patientsäkerhetsarbete. Procent</a></span></div></div>",
-            "DataGenerationDate": 1757980800000.0,
+            "DataGenerationDate": 1797984000000.0,
             "MTypeName": "Patientmedverkan i kommunens systematiska patientsäkerhetsarbete",
             "MName": "Patientmedverkan i kommunens systematiska patientsäkerhetsarbete",
             "Unit": "Procent",
@@ -368,12 +369,12 @@
             "DesiredValue": "högt",
             "InputType": "",
             "Keywords": "Fokusområde 5",
-            "MeasurePeriodInterval": "2020-2025"
+            "MeasurePeriodInterval": "2020-2026"
           },
           {
             "MBusinessKey": "PS319",
             "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/PS319_antibiotika_tandvard/\">Antibiotikaanvändning i tandvården. Per 1 000 invånare</a></span></div></div>",
-            "DataGenerationDate": 1765756800000.0,
+            "DataGenerationDate": 1791936000000.0,
             "MTypeName": "Antibiotikaanvändning i tandvården",
             "MName": "Antibiotikaanvändning i tandvården",
             "Unit": "Per 1 000 invånare",
@@ -385,12 +386,12 @@
             "DesiredValue": "lågt",
             "InputType": "",
             "Keywords": "Fokusområde 2",
-            "MeasurePeriodInterval": "2014-2024"
+            "MeasurePeriodInterval": "2015-2025"
           },
           {
             "MBusinessKey": "PS34",
             "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/PS34_kompetensutvplan_munhalsa/\">Övergripande kompetensutvecklingsplan om munhälsa och munvård i kommunerna. Procent</a></span></div></div>",
-            "DataGenerationDate": 1757980800000.0,
+            "DataGenerationDate": 1797984000000.0,
             "MTypeName": "Övergripande kompetensutvecklingsplan om munhälsa och munvård i kommunerna",
             "MName": "Övergripande kompetensutvecklingsplan om munhälsa och munvård i kommunerna",
             "Unit": "Procent",
@@ -402,12 +403,12 @@
             "DesiredValue": "högt",
             "InputType": "",
             "Keywords": "Fokusområde 5",
-            "MeasurePeriodInterval": "2023-2025"
+            "MeasurePeriodInterval": "2021-2026"
           },
           {
             "MBusinessKey": "PS35",
             "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/PS35_kompetensutvplan_lakemedel/\">Övergripande kompetensutvecklingsplan om läkemedelshantering i kommunerna. Procent</a></span></div></div>",
-            "DataGenerationDate": 1757980800000.0,
+            "DataGenerationDate": 1797984000000.0,
             "MTypeName": "Övergripande kompetensutvecklingsplan om läkemedelshantering i kommunerna",
             "MName": "Övergripande kompetensutvecklingsplan om läkemedelshantering i kommunerna",
             "Unit": "Procent",
@@ -419,17 +420,17 @@
             "DesiredValue": "högt",
             "InputType": "",
             "Keywords": "Fokusområde 5",
-            "MeasurePeriodInterval": "2023-2025"
+            "MeasurePeriodInterval": "2021-2026"
           },
           {
             "MBusinessKey": "PS36",
-            "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/PS36_sj_vardagar/\">Tillgång till sjuksköterskor. Antal</a></span></div></div>",
+            "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/PS36_sj_vardagar/\">Tillgång till sjuksköterska. Antal</a></span></div></div>",
             "DataGenerationDate": 1765497600000.0,
-            "MTypeName": "Tillgång till sjuksköterskor",
-            "MName": "Tillgång till sjuksköterskor",
+            "MTypeName": "Tillgång till sjuksköterska",
+            "MName": "Tillgång till sjuksköterska",
             "Unit": "Antal",
             "AreaName": "Patientsäkerhet",
-            "LinkIndicatorDescription": "https://www.socialstyrelsen.se/statistik-och-data/indikatorer/indikatorbibliotek/tillgang-till-sjukskoterskor",
+            "LinkIndicatorDescription": "https://www.socialstyrelsen.se/statistik-och-data/indikatorer/indikatorbibliotek/tillgang-till-sjukskoterska",
             "LinkIndicatorDescriptionTitle": "Indikatorbeskrivning",
             "DataSource": "Enhetsundersökningen om äldreomsorg och kommunal hälso- och sjukvård. Socialstyrelsen.",
             "Description": "Antal patienter per en sjuksköterska",
@@ -441,7 +442,7 @@
           {
             "MBusinessKey": "PS381-A",
             "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/PS381_suicidriskbedomning/\">Suicidriskbedömning och krisplanering inom öppen- och slutenvård. Procent</a></span></div></div>",
-            "DataGenerationDate": 1765756800000.0,
+            "DataGenerationDate": 1796860800000.0,
             "MTypeName": "Suicidriskbedömning och krisplanering inom öppen- och slutenvård",
             "MName": "Alla bedömningar",
             "Unit": "Procent",
@@ -453,12 +454,12 @@
             "DesiredValue": "högt",
             "InputType": "",
             "Keywords": "Fokusområde 2",
-            "MeasurePeriodInterval": "2014-2024"
+            "MeasurePeriodInterval": "2015-2025"
           },
           {
             "MBusinessKey": "PS381-B",
             "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/PS381_suicidriskbedomning/\">Suicidriskbedömning och krisplanering inom öppen- och slutenvård. Procent</a></span></div></div>",
-            "DataGenerationDate": 1765756800000.0,
+            "DataGenerationDate": 1796860800000.0,
             "MTypeName": "Suicidriskbedömning och krisplanering inom öppen- och slutenvård",
             "MName": "Suicidriskbedömning",
             "Unit": "Procent",
@@ -470,12 +471,12 @@
             "DesiredValue": "högt",
             "InputType": "",
             "Keywords": "Fokusområde 2",
-            "MeasurePeriodInterval": "2014-2024"
+            "MeasurePeriodInterval": "2015-2025"
           },
           {
             "MBusinessKey": "PS381-C",
             "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/PS381_suicidriskbedomning/\">Suicidriskbedömning och krisplanering inom öppen- och slutenvård. Procent</a></span></div></div>",
-            "DataGenerationDate": 1765756800000.0,
+            "DataGenerationDate": 1796860800000.0,
             "MTypeName": "Suicidriskbedömning och krisplanering inom öppen- och slutenvård",
             "MName": "Krisplanering",
             "Unit": "Procent",
@@ -487,12 +488,12 @@
             "DesiredValue": "högt",
             "InputType": "",
             "Keywords": "Fokusområde 2",
-            "MeasurePeriodInterval": "2014-2024"
+            "MeasurePeriodInterval": "2015-2025"
           },
           {
             "MBusinessKey": "PS390-A",
             "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/PS390_lmgenomgang/\">Läkemedelsgenomgång hos äldre. Procent</a></span></div></div>",
-            "DataGenerationDate": 1770681600000.0,
+            "DataGenerationDate": 1796860800000.0,
             "MTypeName": "Läkemedelsgenomgång hos äldre",
             "MName": "Alla läkemedelsgenomgångar",
             "Unit": "Procent",
@@ -504,12 +505,12 @@
             "DesiredValue": "högt",
             "InputType": "",
             "Keywords": "Fokusområde 2",
-            "MeasurePeriodInterval": "2014-2024"
+            "MeasurePeriodInterval": "2015-2025"
           },
           {
             "MBusinessKey": "PS390-B",
             "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/PS390_lmgenomgang/\">Läkemedelsgenomgång hos äldre. Procent</a></span></div></div>",
-            "DataGenerationDate": 1770681600000.0,
+            "DataGenerationDate": 1796860800000.0,
             "MTypeName": "Läkemedelsgenomgång hos äldre",
             "MName": "Enkel läkemedelsgenomgång",
             "Unit": "Procent",
@@ -521,12 +522,12 @@
             "DesiredValue": "högt",
             "InputType": "",
             "Keywords": "Fokusområde 2",
-            "MeasurePeriodInterval": "2014-2024"
+            "MeasurePeriodInterval": "2015-2025"
           },
           {
             "MBusinessKey": "PS390-C",
             "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/PS390_lmgenomgang/\">Läkemedelsgenomgång hos äldre. Procent</a></span></div></div>",
-            "DataGenerationDate": 1770681600000.0,
+            "DataGenerationDate": 1796860800000.0,
             "MTypeName": "Läkemedelsgenomgång hos äldre",
             "MName": "Fördjupad läkemedelsgenomgång",
             "Unit": "Procent",
@@ -538,12 +539,12 @@
             "DesiredValue": "högt",
             "InputType": "",
             "Keywords": "Fokusområde 2",
-            "MeasurePeriodInterval": "2014-2024"
+            "MeasurePeriodInterval": "2015-2025"
           },
           {
             "MBusinessKey": "PS4",
             "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/PS4_utlokalisering_sv/\">Utlokaliseringar i somatisk slutenvård. Per 100 disponibla vårdplatser</a></span></div></div>",
-            "DataGenerationDate": 1754352000000.0,
+            "DataGenerationDate": 1796688000000.0,
             "MTypeName": "Utlokaliseringar i somatisk slutenvård",
             "MName": "Utlokaliseringar i somatisk slutenvård",
             "Unit": "Per 100 disponibla vårdplatser",
@@ -555,7 +556,7 @@
             "DesiredValue": "lågt",
             "InputType": "",
             "Keywords": "Fokusområde 3",
-            "MeasurePeriodInterval": "2014-2024"
+            "MeasurePeriodInterval": "2015-2025"
           },
           {
             "MBusinessKey": "PS45-A",
@@ -609,21 +610,21 @@
             "MeasurePeriodInterval": "2014-2024"
           },
           {
-            "MBusinessKey": "PS501",
-            "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/PS501_tid_lakarbedomning/\">Tid till läkarbedömning vid akutbesök. Mediantid i minuter till första läkarbedömning vid besök på akutmottagning.</a></span></div></div>",
-            "DataGenerationDate": 1765238400000.0,
-            "MTypeName": "Tid till läkarbedömning vid akutbesök",
-            "MName": "Tid till läkarbedömning vid akutbesök",
-            "Unit": "Mediantid i minuter till första läkarbedömning vid besök på akutmottagning.",
+            "MBusinessKey": "PS5",
+            "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/PS5_tand_atgardas_fyllning/\">Vuxna med en eller flera tänder som åtgärdats med fyllning på nytt. </a></span></div></div>",
+            "DataGenerationDate": 1797984000000.0,
+            "MTypeName": "Vuxna med en eller flera tänder som åtgärdats med fyllning på nytt",
+            "MName": "Vuxna med en eller flera tänder som åtgärdats med fyllning på nytt",
+            "Unit": null,
             "AreaName": "Patientsäkerhet",
-            "LinkIndicatorDescription": "https://www.socialstyrelsen.se/statistik-och-data/indikatorer/indikatorbibliotek/tid-till-lakarbedomning-vid-akutbesok",
+            "LinkIndicatorDescription": "https://www.socialstyrelsen.se/statistik-och-data/indikatorer/indikatorbibliotek/",
             "LinkIndicatorDescriptionTitle": "Indikatorbeskrivning",
-            "DataSource": "Patientregistret, Socialstyrelsen",
-            "Description": "Mediantid i minuter till första läkarbedömning vid besök på akutmottagning.",
-            "DesiredValue": "lågt",
+            "DataSource": null,
+            "Description": null,
+            "DesiredValue": null,
             "InputType": "",
-            "Keywords": "Fokusområde 3",
-            "MeasurePeriodInterval": "2015-2024"
+            "Keywords": null,
+            "MeasurePeriodInterval": "2015-2025"
           },
           {
             "MBusinessKey": "PS502",
@@ -660,6 +661,23 @@
             "MeasurePeriodInterval": "2014-2024"
           },
           {
+            "MBusinessKey": "PS6",
+            "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/PS6_tand_atgardas_krona/\">Vuxna med en eller flera tänder som åtgärdats med krona på nytt. </a></span></div></div>",
+            "DataGenerationDate": 1797984000000.0,
+            "MTypeName": "Vuxna med en eller flera tänder som åtgärdats med krona på nytt",
+            "MName": "Vuxna med en eller flera tänder som åtgärdats med krona på nytt",
+            "Unit": null,
+            "AreaName": "Patientsäkerhet",
+            "LinkIndicatorDescription": "https://www.socialstyrelsen.se/statistik-och-data/indikatorer/indikatorbibliotek/",
+            "LinkIndicatorDescriptionTitle": "Indikatorbeskrivning",
+            "DataSource": null,
+            "Description": null,
+            "DesiredValue": null,
+            "InputType": "",
+            "Keywords": null,
+            "MeasurePeriodInterval": "2015-2025"
+          },
+          {
             "MBusinessKey": "PS7",
             "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/PS7_tand_atgardas_pa_nytt/\">Vuxna med en eller flera tänder som åtgärdats på nytt. Procent</a></span></div></div>",
             "DataGenerationDate": 1765756800000.0,
@@ -679,7 +697,7 @@
           {
             "MBusinessKey": "PS8",
             "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/PS8_riskbedomning_kom_HoS/\">Riskbedömningar i kommunal hälso- och sjukvård (fall). </a></span></div></div>",
-            "DataGenerationDate": 1757980800000.0,
+            "DataGenerationDate": 1797984000000.0,
             "MTypeName": "Riskbedömningar i kommunal hälso- och sjukvård (fall)",
             "MName": "Riskbedömningar i kommunal hälso- och sjukvård (fall)",
             "Unit": null,
@@ -691,7 +709,7 @@
             "DesiredValue": null,
             "InputType": "",
             "Keywords": null,
-            "MeasurePeriodInterval": "2024-2025"
+            "MeasurePeriodInterval": "2021-2026"
           }
         ],
         "result_format": "json",

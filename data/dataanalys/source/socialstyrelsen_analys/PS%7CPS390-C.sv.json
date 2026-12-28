@@ -2,24 +2,24 @@
   "key": "socialstyrelsen_analys/PS|PS390-C/sv",
   "identifier": "PS|PS390-C",
   "language": "sv",
-  "updated": 1770681600000.0,
-  "retrieved_at": "2026-10-16T17:17:47.454206+00:00",
+  "updated": 1796860800000.0,
+  "retrieved_at": "2026-12-28T14:49:51.741019+00:00",
   "responses": {
     "cube": {
       "result": [
         {
-          "cache_key": "bab542f3e76f5a62040a9db395504e86",
+          "cache_key": "ba341629dfd2a670f5edf876e0ae8682",
           "cached_dttm": null,
           "cache_timeout": 86400,
           "applied_template_filters": [],
           "annotation_data": {},
           "error": null,
           "is_cached": null,
-          "query": "SELECT TOP 20000 [GroupTypeName] AS [GroupTypeName], [GroupName] AS [GroupName], [Kön] AS [Kön], [Ålder] AS [Ålder], [Measurementperiodtype] AS [Measurementperiodtype], [Mätperiod] AS [Mätperiod], [MeasurementPeriodDate] AS [MeasurementPeriodDate] \nFROM (SELECT \n\t  MBusinessKey\n    ,Version\n\t  ,GroupKey\n\t  ,MTypeBusinessKey\n    ,MTypeName as Namn_MåttTyp\n\t  ,MName as Namn_Mått\n\t\t,GroupTypeName\n\t\t,Indelning_typ_desc\n\t\t,Enhet\n\t\t,Kommun\n\t\t,Region\n    ,GroupName\n    ,MeasurementPeriod as Mätperiod\n\t  ,Measurementperiodtype\n\t  ,MeasurementPeriodDate\n\t  ,PeriodStartYear\n\t  ,PeriodStartQuarter\n    ,IsLastPeriod\n\t  ,LastPeriodFilterFlag\n    ,Age as Ålder\n    ,Gender as Kön\n  \t,concat(GroupName, '; ', Age, '; ', Gender) as LegendBase\n    ,ValueD0\n\t  ,ValueD1\n\t  ,Value as Värde\n    ,ValueD3\n    ,ValueD4\n        ,ValueChar\n    ,numerator as Täljare\n\t  ,denominator as Nämnare\n\t  ,cihigh as KI_HögreGräns\n\t  ,cilow as KI_LägreGräns\n\t  ,Quartile1 as Kvartil1\n\t  ,Quartile2 as Median\n\t  ,Quartile3 as Kvartil3\n\t  ,MinValue as MinVärde\n\t  ,Percentile10 as Percentil10\n\t  ,Percentile90 as Percentil90\n\t  ,MaxValue as MaxVärde\n    ,DataGenerationDate\n    ,Commentary as Kommentar\n\tFROM [semantic].[VAI_PS_Trends]\n) AS virtual_table \nWHERE [MBusinessKey] IN (N'PS390-C') AND [GroupTypeName] IN (N'Riket', N'Region') GROUP BY [GroupTypeName], [GroupName], [Kön], [Ålder], [Measurementperiodtype], [Mätperiod], [MeasurementPeriodDate];\n\n",
+          "query": "SELECT TOP 20000 [GroupTypeName] AS [GroupTypeName], [GroupName] AS [GroupName], [Kön] AS [Kön], [Ålder] AS [Ålder], [Measurementperiodtype] AS [Measurementperiodtype], [Mätperiod] AS [Mätperiod], [MeasurementPeriodDate] AS [MeasurementPeriodDate] \nFROM (SELECT \n\t  MBusinessKey\n    ,Version\n\t  ,GroupKey\n\t  ,MTypeBusinessKey\n    ,MTypeName as Namn_MåttTyp\n\t  ,MName as Namn_Mått\n\t\t,GroupTypeName\n\t\t,Indelning_typ_desc\n\t\t,Enhet\n\t\t,Kommun\n\t\t,Region\n    ,GroupName\n    ,MeasurementPeriod as Mätperiod\n\t  ,Measurementperiodtype\n\t  ,MeasurementPeriodDate\n\t  ,PeriodStartYear\n\t  ,PeriodStartQuarter\n    ,IsLastPeriod\n\t  ,LastPeriodFilterFlag\n    ,Age as Ålder\n    ,Gender as Kön\n  \t,concat(GroupName, '; ', Age, '; ', Gender) as LegendBase\n\t  ,Value as Värde\n\t  ,ValueD4\n    ,ValueChar\n    ,crude\n    ,numerator as Täljare\n\t  ,denominator as Nämnare\n\t  ,cihigh as KI_HögreGräns\n\t  ,cilow as KI_LägreGräns\n\t  ,Quartile1 as Kvartil1\n\t  ,Quartile2 as Median\n\t  ,Quartile3 as Kvartil3\n\t  ,MinValue as MinVärde\n\t  ,Percentile10 as Percentil10\n\t  ,Percentile90 as Percentil90\n\t  ,MaxValue as MaxVärde\n    ,DataGenerationDate\n    ,Commentary as Kommentar\n\tFROM [semantic].[VAI_PS_Trends]\n) AS virtual_table \nWHERE [MBusinessKey] IN (N'PS390-C') AND [GroupTypeName] IN (N'Riket', N'Region') GROUP BY [GroupTypeName], [GroupName], [Kön], [Ålder], [Measurementperiodtype], [Mätperiod], [MeasurementPeriodDate];\n\n",
           "status": "success",
           "stacktrace": null,
-          "rowcount": 792,
-          "sql_rowcount": 792,
+          "rowcount": 864,
+          "sql_rowcount": 864,
           "from_dttm": null,
           "to_dttm": null,
           "label_map": {
@@ -846,7 +846,79 @@
             788,
             789,
             790,
-            791
+            791,
+            792,
+            793,
+            794,
+            795,
+            796,
+            797,
+            798,
+            799,
+            800,
+            801,
+            802,
+            803,
+            804,
+            805,
+            806,
+            807,
+            808,
+            809,
+            810,
+            811,
+            812,
+            813,
+            814,
+            815,
+            816,
+            817,
+            818,
+            819,
+            820,
+            821,
+            822,
+            823,
+            824,
+            825,
+            826,
+            827,
+            828,
+            829,
+            830,
+            831,
+            832,
+            833,
+            834,
+            835,
+            836,
+            837,
+            838,
+            839,
+            840,
+            841,
+            842,
+            843,
+            844,
+            845,
+            846,
+            847,
+            848,
+            849,
+            850,
+            851,
+            852,
+            853,
+            854,
+            855,
+            856,
+            857,
+            858,
+            859,
+            860,
+            861,
+            862,
+            863
           ],
           "coltypes": [
             1,
@@ -960,6 +1032,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Blekinge",
+              "Kön": "Kvinnor",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Blekinge",
               "Kön": "Kön, totalt",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -1059,6 +1140,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Blekinge",
+              "Kön": "Kön, totalt",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Blekinge",
               "Kön": "Män",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -1157,6 +1247,15 @@
             },
             {
               "GroupTypeName": "Region",
+              "GroupName": "Blekinge",
+              "Kön": "Män",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
               "GroupName": "Dalarna",
               "Kön": "Kvinnor",
               "Ålder": "75 år eller äldre",
@@ -1257,6 +1356,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Dalarna",
+              "Kön": "Kvinnor",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Dalarna",
               "Kön": "Kön, totalt",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -1356,6 +1464,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Dalarna",
+              "Kön": "Kön, totalt",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Dalarna",
               "Kön": "Män",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -1451,6 +1568,15 @@
               "Measurementperiodtype": "1_ar",
               "Mätperiod": "2024",
               "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Dalarna",
+              "Kön": "Män",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
             },
             {
               "GroupTypeName": "Region",
@@ -1554,6 +1680,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Gotland",
+              "Kön": "Kvinnor",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Gotland",
               "Kön": "Kön, totalt",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -1653,6 +1788,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Gotland",
+              "Kön": "Kön, totalt",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Gotland",
               "Kön": "Män",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -1751,6 +1895,15 @@
             },
             {
               "GroupTypeName": "Region",
+              "GroupName": "Gotland",
+              "Kön": "Män",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
               "GroupName": "Gävleborg",
               "Kön": "Kvinnor",
               "Ålder": "75 år eller äldre",
@@ -1851,6 +2004,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Gävleborg",
+              "Kön": "Kvinnor",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Gävleborg",
               "Kön": "Kön, totalt",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -1950,6 +2112,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Gävleborg",
+              "Kön": "Kön, totalt",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Gävleborg",
               "Kön": "Män",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -2045,6 +2216,15 @@
               "Measurementperiodtype": "1_ar",
               "Mätperiod": "2024",
               "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Gävleborg",
+              "Kön": "Män",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
             },
             {
               "GroupTypeName": "Region",
@@ -2148,6 +2328,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Halland",
+              "Kön": "Kvinnor",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Halland",
               "Kön": "Kön, totalt",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -2247,6 +2436,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Halland",
+              "Kön": "Kön, totalt",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Halland",
               "Kön": "Män",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -2345,6 +2543,15 @@
             },
             {
               "GroupTypeName": "Region",
+              "GroupName": "Halland",
+              "Kön": "Män",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
               "GroupName": "Jämtland",
               "Kön": "Kvinnor",
               "Ålder": "75 år eller äldre",
@@ -2445,6 +2652,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Jämtland",
+              "Kön": "Kvinnor",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Jämtland",
               "Kön": "Kön, totalt",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -2544,6 +2760,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Jämtland",
+              "Kön": "Kön, totalt",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Jämtland",
               "Kön": "Män",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -2639,6 +2864,15 @@
               "Measurementperiodtype": "1_ar",
               "Mätperiod": "2024",
               "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Jämtland",
+              "Kön": "Män",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
             },
             {
               "GroupTypeName": "Region",
@@ -2742,6 +2976,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Jönköping",
+              "Kön": "Kvinnor",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Jönköping",
               "Kön": "Kön, totalt",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -2841,6 +3084,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Jönköping",
+              "Kön": "Kön, totalt",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Jönköping",
               "Kön": "Män",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -2939,6 +3191,15 @@
             },
             {
               "GroupTypeName": "Region",
+              "GroupName": "Jönköping",
+              "Kön": "Män",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
               "GroupName": "Kalmar",
               "Kön": "Kvinnor",
               "Ålder": "75 år eller äldre",
@@ -3039,6 +3300,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Kalmar",
+              "Kön": "Kvinnor",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Kalmar",
               "Kön": "Kön, totalt",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -3138,6 +3408,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Kalmar",
+              "Kön": "Kön, totalt",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Kalmar",
               "Kön": "Män",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -3233,6 +3512,15 @@
               "Measurementperiodtype": "1_ar",
               "Mätperiod": "2024",
               "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Kalmar",
+              "Kön": "Män",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
             },
             {
               "GroupTypeName": "Region",
@@ -3336,6 +3624,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Kronoberg",
+              "Kön": "Kvinnor",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Kronoberg",
               "Kön": "Kön, totalt",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -3435,6 +3732,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Kronoberg",
+              "Kön": "Kön, totalt",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Kronoberg",
               "Kön": "Män",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -3533,6 +3839,15 @@
             },
             {
               "GroupTypeName": "Region",
+              "GroupName": "Kronoberg",
+              "Kön": "Män",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
               "GroupName": "Norrbotten",
               "Kön": "Kvinnor",
               "Ålder": "75 år eller äldre",
@@ -3633,6 +3948,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Norrbotten",
+              "Kön": "Kvinnor",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Norrbotten",
               "Kön": "Kön, totalt",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -3732,6 +4056,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Norrbotten",
+              "Kön": "Kön, totalt",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Norrbotten",
               "Kön": "Män",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -3827,6 +4160,15 @@
               "Measurementperiodtype": "1_ar",
               "Mätperiod": "2024",
               "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Norrbotten",
+              "Kön": "Män",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
             },
             {
               "GroupTypeName": "Region",
@@ -3930,6 +4272,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Skåne",
+              "Kön": "Kvinnor",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Skåne",
               "Kön": "Kön, totalt",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -4029,6 +4380,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Skåne",
+              "Kön": "Kön, totalt",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Skåne",
               "Kön": "Män",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -4127,6 +4487,15 @@
             },
             {
               "GroupTypeName": "Region",
+              "GroupName": "Skåne",
+              "Kön": "Män",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
               "GroupName": "Stockholm",
               "Kön": "Kvinnor",
               "Ålder": "75 år eller äldre",
@@ -4227,6 +4596,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Stockholm",
+              "Kön": "Kvinnor",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Stockholm",
               "Kön": "Kön, totalt",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -4326,6 +4704,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Stockholm",
+              "Kön": "Kön, totalt",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Stockholm",
               "Kön": "Män",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -4424,6 +4811,15 @@
             },
             {
               "GroupTypeName": "Region",
+              "GroupName": "Stockholm",
+              "Kön": "Män",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
               "GroupName": "Södermanland",
               "Kön": "Kvinnor",
               "Ålder": "75 år eller äldre",
@@ -4524,6 +4920,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Södermanland",
+              "Kön": "Kvinnor",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Södermanland",
               "Kön": "Kön, totalt",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -4623,6 +5028,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Södermanland",
+              "Kön": "Kön, totalt",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Södermanland",
               "Kön": "Män",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -4721,6 +5135,15 @@
             },
             {
               "GroupTypeName": "Region",
+              "GroupName": "Södermanland",
+              "Kön": "Män",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
               "GroupName": "Uppsala",
               "Kön": "Kvinnor",
               "Ålder": "75 år eller äldre",
@@ -4821,6 +5244,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Uppsala",
+              "Kön": "Kvinnor",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Uppsala",
               "Kön": "Kön, totalt",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -4920,6 +5352,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Uppsala",
+              "Kön": "Kön, totalt",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Uppsala",
               "Kön": "Män",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -5018,6 +5459,15 @@
             },
             {
               "GroupTypeName": "Region",
+              "GroupName": "Uppsala",
+              "Kön": "Män",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
               "GroupName": "Värmland",
               "Kön": "Kvinnor",
               "Ålder": "75 år eller äldre",
@@ -5118,6 +5568,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Värmland",
+              "Kön": "Kvinnor",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Värmland",
               "Kön": "Kön, totalt",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -5217,6 +5676,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Värmland",
+              "Kön": "Kön, totalt",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Värmland",
               "Kön": "Män",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -5315,6 +5783,15 @@
             },
             {
               "GroupTypeName": "Region",
+              "GroupName": "Värmland",
+              "Kön": "Män",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
               "GroupName": "Västerbotten",
               "Kön": "Kvinnor",
               "Ålder": "75 år eller äldre",
@@ -5415,6 +5892,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Västerbotten",
+              "Kön": "Kvinnor",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Västerbotten",
               "Kön": "Kön, totalt",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -5514,6 +6000,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Västerbotten",
+              "Kön": "Kön, totalt",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Västerbotten",
               "Kön": "Män",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -5612,6 +6107,15 @@
             },
             {
               "GroupTypeName": "Region",
+              "GroupName": "Västerbotten",
+              "Kön": "Män",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
               "GroupName": "Västernorrland",
               "Kön": "Kvinnor",
               "Ålder": "75 år eller äldre",
@@ -5712,6 +6216,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Västernorrland",
+              "Kön": "Kvinnor",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Västernorrland",
               "Kön": "Kön, totalt",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -5811,6 +6324,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Västernorrland",
+              "Kön": "Kön, totalt",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Västernorrland",
               "Kön": "Män",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -5909,6 +6431,15 @@
             },
             {
               "GroupTypeName": "Region",
+              "GroupName": "Västernorrland",
+              "Kön": "Män",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
               "GroupName": "Västmanland",
               "Kön": "Kvinnor",
               "Ålder": "75 år eller äldre",
@@ -6009,6 +6540,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Västmanland",
+              "Kön": "Kvinnor",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Västmanland",
               "Kön": "Kön, totalt",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -6108,6 +6648,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Västmanland",
+              "Kön": "Kön, totalt",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Västmanland",
               "Kön": "Män",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -6206,6 +6755,15 @@
             },
             {
               "GroupTypeName": "Region",
+              "GroupName": "Västmanland",
+              "Kön": "Män",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
               "GroupName": "Västra Götaland",
               "Kön": "Kvinnor",
               "Ålder": "75 år eller äldre",
@@ -6306,6 +6864,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Västra Götaland",
+              "Kön": "Kvinnor",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Västra Götaland",
               "Kön": "Kön, totalt",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -6405,6 +6972,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Västra Götaland",
+              "Kön": "Kön, totalt",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Västra Götaland",
               "Kön": "Män",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -6503,6 +7079,15 @@
             },
             {
               "GroupTypeName": "Region",
+              "GroupName": "Västra Götaland",
+              "Kön": "Män",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
               "GroupName": "Örebro",
               "Kön": "Kvinnor",
               "Ålder": "75 år eller äldre",
@@ -6603,6 +7188,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Örebro",
+              "Kön": "Kvinnor",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Örebro",
               "Kön": "Kön, totalt",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -6702,6 +7296,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Örebro",
+              "Kön": "Kön, totalt",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Örebro",
               "Kön": "Män",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -6800,6 +7403,15 @@
             },
             {
               "GroupTypeName": "Region",
+              "GroupName": "Örebro",
+              "Kön": "Män",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
               "GroupName": "Östergötland",
               "Kön": "Kvinnor",
               "Ålder": "75 år eller äldre",
@@ -6900,6 +7512,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Östergötland",
+              "Kön": "Kvinnor",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Östergötland",
               "Kön": "Kön, totalt",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -6999,6 +7620,15 @@
             {
               "GroupTypeName": "Region",
               "GroupName": "Östergötland",
+              "Kön": "Kön, totalt",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Östergötland",
               "Kön": "Män",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -7094,6 +7724,15 @@
               "Measurementperiodtype": "1_ar",
               "Mätperiod": "2024",
               "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Region",
+              "GroupName": "Östergötland",
+              "Kön": "Män",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
             },
             {
               "GroupTypeName": "Riket",
@@ -7193,6 +7832,15 @@
               "Measurementperiodtype": "1_ar",
               "Mätperiod": "2024",
               "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Riket",
+              "GroupName": "Riket",
+              "Kön": "Kvinnor",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
             },
             {
               "GroupTypeName": "Riket",
@@ -7297,6 +7945,15 @@
               "GroupTypeName": "Riket",
               "GroupName": "Riket",
               "Kön": "Kvinnor",
+              "Ålder": "75-79 år",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Riket",
+              "GroupName": "Riket",
+              "Kön": "Kvinnor",
               "Ålder": "80 år eller äldre",
               "Measurementperiodtype": "1_ar",
               "Mätperiod": "2014",
@@ -7395,6 +8052,15 @@
             {
               "GroupTypeName": "Riket",
               "GroupName": "Riket",
+              "Kön": "Kvinnor",
+              "Ålder": "80 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Riket",
+              "GroupName": "Riket",
               "Kön": "Kön, totalt",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -7495,6 +8161,15 @@
               "GroupTypeName": "Riket",
               "GroupName": "Riket",
               "Kön": "Kön, totalt",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Riket",
+              "GroupName": "Riket",
+              "Kön": "Kön, totalt",
               "Ålder": "75-79 år",
               "Measurementperiodtype": "1_ar",
               "Mätperiod": "2014",
@@ -7594,6 +8269,15 @@
               "GroupTypeName": "Riket",
               "GroupName": "Riket",
               "Kön": "Kön, totalt",
+              "Ålder": "75-79 år",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Riket",
+              "GroupName": "Riket",
+              "Kön": "Kön, totalt",
               "Ålder": "80 år eller äldre",
               "Measurementperiodtype": "1_ar",
               "Mätperiod": "2014",
@@ -7692,6 +8376,15 @@
             {
               "GroupTypeName": "Riket",
               "GroupName": "Riket",
+              "Kön": "Kön, totalt",
+              "Ålder": "80 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Riket",
+              "GroupName": "Riket",
               "Kön": "Män",
               "Ålder": "75 år eller äldre",
               "Measurementperiodtype": "1_ar",
@@ -7792,6 +8485,15 @@
               "GroupTypeName": "Riket",
               "GroupName": "Riket",
               "Kön": "Män",
+              "Ålder": "75 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Riket",
+              "GroupName": "Riket",
+              "Kön": "Män",
               "Ålder": "75-79 år",
               "Measurementperiodtype": "1_ar",
               "Mätperiod": "2014",
@@ -7891,6 +8593,15 @@
               "GroupTypeName": "Riket",
               "GroupName": "Riket",
               "Kön": "Män",
+              "Ålder": "75-79 år",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
+            },
+            {
+              "GroupTypeName": "Riket",
+              "GroupName": "Riket",
+              "Kön": "Män",
               "Ålder": "80 år eller äldre",
               "Measurementperiodtype": "1_ar",
               "Mätperiod": "2014",
@@ -7985,6 +8696,15 @@
               "Measurementperiodtype": "1_ar",
               "Mätperiod": "2024",
               "MeasurementPeriodDate": 1735603200000.0
+            },
+            {
+              "GroupTypeName": "Riket",
+              "GroupName": "Riket",
+              "Kön": "Män",
+              "Ålder": "80 år eller äldre",
+              "Measurementperiodtype": "1_ar",
+              "Mätperiod": "2025",
+              "MeasurementPeriodDate": 1767139200000.0
             }
           ],
           "result_format": "json",
@@ -8005,7 +8725,7 @@
     "row": {
       "MBusinessKey": "PS390-C",
       "HrefIndicatorDashboard": "<div style=\"display:flex; align-items:center;\"><div style=\"display:flex; flex-direction:column;\"><span style=\"font-weight:800; font-size:14px; font-color:#005892;\"><a href=\"https://dataanalys.socialstyrelsen.se/superset/dashboard/PS390_lmgenomgang/\">Läkemedelsgenomgång hos äldre. Procent</a></span></div></div>",
-      "DataGenerationDate": 1770681600000.0,
+      "DataGenerationDate": 1796860800000.0,
       "MTypeName": "Läkemedelsgenomgång hos äldre",
       "MName": "Fördjupad läkemedelsgenomgång",
       "Unit": "Procent",
@@ -8017,7 +8737,7 @@
       "DesiredValue": "högt",
       "InputType": "",
       "Keywords": "Fokusområde 2",
-      "MeasurePeriodInterval": "2014-2024"
+      "MeasurePeriodInterval": "2015-2025"
     },
     "columns": {
       "indicator": "MBusinessKey",
