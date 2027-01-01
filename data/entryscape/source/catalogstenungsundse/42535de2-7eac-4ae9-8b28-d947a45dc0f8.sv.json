@@ -1,0 +1,206 @@
+{
+  "key": "catalogstenungsundse/42535de2-7eac-4ae9-8b28-d947a45dc0f8/sv",
+  "identifier": "42535de2-7eac-4ae9-8b28-d947a45dc0f8",
+  "language": "sv",
+  "updated": null,
+  "retrieved_at": "2027-01-01T13:51:13.875357+00:00",
+  "responses": {
+    "discovery": {
+      "provider_code": "catalogstenungsundse",
+      "dataset_code": "42535de2-7eac-4ae9-8b28-d947a45dc0f8",
+      "language": "sv",
+      "base_url": "https://catalog.stenungsund.se",
+      "table_url": "https://catalog.stenungsund.se/rowstore/dataset/42535de2-7eac-4ae9-8b28-d947a45dc0f8",
+      "title": "Utskrifter",
+      "published": null,
+      "paths": [
+        {
+          "distribution": "https://catalog.stenungsund.se/store/1/resource/63",
+          "dataset": "https://catalog.stenungsund.se/store/1/resource/59"
+        }
+      ],
+      "catalogue": {
+        "dataset_title": {
+          "sv": "Utskrifter"
+        },
+        "dataset_description": {
+          "sv": "Antalet utskrifter på kommunens skrivare - volym per år."
+        },
+        "distribution_title": {},
+        "source_distribution": "https://catalog.stenungsund.se/store/1/resource/61",
+        "distribution_modified": null,
+        "dataset_modified": null,
+        "dataset_issued": "2026-12-17",
+        "publisher": "https://catalog.stenungsund.se/store/1/resource/1",
+        "themes": []
+      }
+    }
+  },
+  "derived": {
+    "document": {
+      "version": "2.0",
+      "class": "dataset",
+      "label": "Utskrifter",
+      "updated": null,
+      "source": "catalogstenungsundse",
+      "id": [
+        "year",
+        "phone",
+        "email",
+        "measure"
+      ],
+      "size": [
+        2,
+        1,
+        1,
+        3
+      ],
+      "dimension": {
+        "year": {
+          "label": "year",
+          "category": {
+            "index": {
+              "2024": 0,
+              "2025": 1
+            },
+            "label": {
+              "2024": "2024",
+              "2025": "2025"
+            }
+          },
+          "extension": {
+            "rowstore": {
+              "column": "year",
+              "role": "dimension",
+              "reason": "name",
+              "time": true
+            }
+          }
+        },
+        "phone": {
+          "label": "phone",
+          "category": {
+            "index": {
+              "0303-730000": 0
+            },
+            "label": {
+              "0303-730000": "0303-730000"
+            }
+          },
+          "extension": {
+            "rowstore": {
+              "column": "phone",
+              "role": "dimension",
+              "reason": "text values",
+              "time": false
+            }
+          }
+        },
+        "email": {
+          "label": "email",
+          "category": {
+            "index": {
+              "digitalisering@stenungsund.se": 0
+            },
+            "label": {
+              "digitalisering@stenungsund.se": "digitalisering@stenungsund.se"
+            }
+          },
+          "extension": {
+            "rowstore": {
+              "column": "email",
+              "role": "dimension",
+              "reason": "text values",
+              "time": false
+            }
+          }
+        },
+        "measure": {
+          "label": "measure",
+          "category": {
+            "index": {
+              "volume": 0,
+              "printers": 1,
+              "source": 2
+            },
+            "label": {
+              "volume": "volume",
+              "printers": "printers",
+              "source": "source"
+            }
+          },
+          "extension": {
+            "rowstore": {
+              "columns": {
+                "volume": "volume",
+                "printers": "printers",
+                "source": "﻿source"
+              },
+              "reasons": {
+                "volume": "numeric values",
+                "printers": "numeric values",
+                "source": "numeric values"
+              }
+            }
+          }
+        }
+      },
+      "value": [],
+      "extension": {
+        "metadata_harvest": {
+          "provider_code": "catalogstenungsundse",
+          "dataset_code": "42535de2-7eac-4ae9-8b28-d947a45dc0f8",
+          "language": "sv",
+          "base_url": "https://catalog.stenungsund.se",
+          "table_url": "https://catalog.stenungsund.se/rowstore/dataset/42535de2-7eac-4ae9-8b28-d947a45dc0f8",
+          "title": "Utskrifter",
+          "published": null,
+          "paths": [
+            {
+              "distribution": "https://catalog.stenungsund.se/store/1/resource/63",
+              "dataset": "https://catalog.stenungsund.se/store/1/resource/59"
+            }
+          ],
+          "catalogue": {
+            "dataset_title": {
+              "sv": "Utskrifter"
+            },
+            "dataset_description": {
+              "sv": "Antalet utskrifter på kommunens skrivare - volym per år."
+            },
+            "distribution_title": {},
+            "source_distribution": "https://catalog.stenungsund.se/store/1/resource/61",
+            "distribution_modified": null,
+            "dataset_modified": null,
+            "dataset_issued": "2026-12-17",
+            "publisher": "https://catalog.stenungsund.se/store/1/resource/1",
+            "themes": []
+          }
+        },
+        "rowstore": {
+          "rowcount": 2,
+          "columns": [
+            "volume",
+            "printers",
+            "year",
+            "phone",
+            "﻿source",
+            "email"
+          ],
+          "strategy": "single_page",
+          "requests": 1,
+          "full_scan_requests": 1,
+          "dimension_key_unique_in_sample": true
+        }
+      },
+      "role": {
+        "metric": [
+          "measure"
+        ],
+        "time": [
+          "year"
+        ]
+      }
+    }
+  }
+}

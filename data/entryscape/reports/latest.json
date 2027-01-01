@@ -1,45 +1,50 @@
 {
-  "run_id": "a9f87a18f7e54417963da691c8a90683",
+  "run_id": "68b148fbd2b44ca497d64b144184bb81",
   "status": "completed_with_errors",
   "continue": false,
   "interrupted": null,
   "selection": null,
   "counts": {
-    "unchanged": 361,
-    "harvested": 194,
-    "empty": 3,
+    "unchanged": 436,
+    "harvested": 125,
+    "empty": 4,
     "deferred": 4,
-    "removed": 1,
-    "failed": 1
+    "removed": 0,
+    "failed": 2
   },
   "requests": 846,
   "deferred_tables": [
     {
       "table": "catalogborasse/ee2e049d-6e22-409f-bf86-ab4d8e32e03e",
-      "rowcount": 210155,
+      "rowcount": 237044,
       "reason": "source metadata not public (HTTP 401)",
-      "paging_requests": 420
-    },
-    {
-      "table": "cataloggoteborgse/12e75096-583d-4c0b-afac-093e90d8489e",
-      "rowcount": 51863,
-      "reason": "source files have 51864 rows, the table 51863",
-      "paging_requests": 103
+      "paging_requests": 474
     },
     {
       "table": "cataloggoteborgse/a3185bc2-f9a9-4410-8a63-1f7d5b4655e2",
-      "rowcount": 1088114,
-      "reason": "source files have 2176248 rows, the table 1088114",
-      "paging_requests": 2176
+      "rowcount": 1193751,
+      "reason": "source files have 2387524 rows, the table 1193751",
+      "paging_requests": 2387
+    },
+    {
+      "table": "catalogsodertaljese/07d69647-1fe6-418b-a084-87da2a0d2fb7",
+      "rowcount": 17992,
+      "reason": "source file is application/vnd.openxmlformats-officedocument.spreadsheetml.sheet and binary, not CSV",
+      "paging_requests": 35
     },
     {
       "table": "catalogtrollhattanse/1a1947ea-7154-4489-bd7d-cd0fdd1627a1",
       "rowcount": 36052,
-      "reason": "source files have 90693 rows, the table 36052",
+      "reason": "source files have 101623 rows, the table 36052",
       "paging_requests": 72
     }
   ],
   "errors": [
+    {
+      "stage": "metadata",
+      "resource": "transportstyrelsenentryscapenet/082ac7d3-1e95-4a94-9c9f-3496125e5828",
+      "error": "AttributeError: 'NoneType' object has no attribute 'replace'"
+    },
     {
       "stage": "metadata",
       "resource": "transportstyrelsenentryscapenet/66784d16-fa9a-4393-a72e-0f08af6705d7",
